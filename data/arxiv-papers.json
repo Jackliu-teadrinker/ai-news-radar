@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:52:26.392485+00:00",
+  "generated_at": "2026-11-30T21:00:46.205643+00:00",
   "total_items": 30,
   "items": [
     {
@@ -557,7 +557,7 @@
       "category": "cs.RO",
       "published_at": "2026-11-27T15:44:40+00:00",
       "updated_at": "2026-11-27T15:44:40Z",
-      "title_zh": "LaGarNet：准静态拾放服装平整的潜在世界模型",
+      "title_zh": "LaGarNet：准静态拾取和放置服装平整的潜在世界模型",
       "relevance": 0.26,
       "description": "Manipulating cloth is a grand challenge in robotics: its many degrees of freedom yield an enormous state-action space that makes learning-based control extremely difficult to train. We present a goal-conditioned recurrent state-space model (GC-RSSM) that learns the latent dynamics of pick-and-place garment manipulation. Unlike the velocity- and position-controlled settings in which latent world models are usually studied, high-level pick-and-place is quasi-static: consecutive observations are not temporally continuous, and each transition is a single large deformation. We first show that a latent world model nonetheless learns useful dynamics in this regime; our method LaGarNet matches the state-of-the-art performance of mesh-based continuous planning methods on the difficult task of garment flattening whilst using five times fewer parameters and inferring over an order of magnitude faster. Also trained on our coverage-alignment reward and on our generalisable data collection procedure, LaGarNet produces a single policy that flattens four garment types in both simulation and the real world",
       "authority": 10,
@@ -947,7 +947,7 @@
       "category": "cs.RO",
       "published_at": "2026-11-27T18:37:15+00:00",
       "updated_at": "2026-11-27T18:37:15Z",
-      "title_zh": "定位足以应对 GPS 拒绝的空中导航",
+      "title_zh": "定位足以实现 GPS 拒绝的空中导航",
       "relevance": 0.14,
       "description": "Zero-shot visual place recognition against georeferenced aerial imagery supports accurate GPS-denied UAV position estimation without task-specific training, but existing results rely on prescribed flight paths, inertial odometry, and maps that describe the current scene. We study what happen when the loop is closed: a UAV released at an unknown position must reach a known goal using only sequential observations and a pre-acquired reference map, with no route, no inertial odometry in the localization chain, and no training. We formalize this setting as a continuous POMDP and prove a finite-sample bound showing that the belief concentrates at a rate given by the difference between two divergences, terrain distinctiveness and reference-map staleness, and that the controller enters this rate only by choosing where the margin is sampled. A matching lower bound follows: where the margin is near-uniform over the reachable region, an information-seeking detour can improve concentration by at most a map-determined factor, and where staleness dominates it cannot help at all. Between these lies a regime of sharply varying margin in which a detour can pay, and which our benchmarks do not isolate. Empirically, we find that localization is the binding constraint: a particle filter weighted by off-the-shelf foundation-model descriptors and guided by direct goal-pointing reaches success rates of 0.91 and 0.60 across mild and severe mapchange benchmarks (temporally extended SwissView and post-disaster xBD), outperforming the strongest reinforcement learning baseline (0.76 and 0.36) and a SLAM+A pipeline (0.51 and 0.08). The advantage widens as the map ages: SLAM+A falls from 0.51 to 0.08 under structural change, the belief-space approach from 0.91 to 0.60. As the analysis predicts, four active-localization mechanisms give no improvement on these two benchmarks and often cost efficiency.",
       "authority": 10,
