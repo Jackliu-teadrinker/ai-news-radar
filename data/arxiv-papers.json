@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T04:21:04.284663+00:00",
+  "generated_at": "2026-11-30T04:49:23.749509+00:00",
   "total_items": 30,
   "items": [
     {
@@ -674,7 +674,7 @@
       "category": "cs.RO",
       "published_at": "2026-11-26T15:08:51+00:00",
       "updated_at": "2026-11-26T15:08:51Z",
-      "title_zh": "训练人类教授机器人：视觉运动演示技能的提高、转移和保留",
+      "title_zh": "训练人类教授机器人：视觉运动演示技能的提升、转移和保留",
       "relevance": 0.26,
       "description": "Teleoperation and AR interfaces make demonstrations easier to collect, but not necessarily easier for robots to learn from. This paper introduces DEMT, which evaluates successful demonstrations through robot deployment and converts into AR guidance for human training. In simulation, all demonstrations complete the task, yet variation in path, contact orientation, or timing lowers robot deployment success by 70 percentage points on average. A controlled study with 20 novices shows that training improves robot learning even after guidance is removed. Policies learned from trained participants' demonstrations achieve success rates 63 percentage points higher on average on block manipulation and 55 percentage points higher on a longer-horizon task than those learned from untrained participants. Two months later, without refresher training, trained participants retain a teaching advantage on new tasks: robot success rates are higher by 24 percentage points on obstacle avoidance with multiple valid solutions and by 39 percentage points on average on unfamiliar fruits. These findings establish human teaching skill as a resource that can be trained, transferred, and retained, making demonstrator training a complementary route to better robot learning without increasing the demonstration budget.",
       "authority": 10,
@@ -713,7 +713,6 @@
       "category": "cs.RO",
       "published_at": "2026-11-26T20:06:15+00:00",
       "updated_at": "2026-11-26T20:06:15Z",
-      "title_zh": "短期饱和期间多轴惯性信号的结构恢复",
       "relevance": 0.14,
       "description": "Sensing highly dynamic motion requires continuous inertial measurements, which are limited by the sensor range. Brief saturation clips the peaks and obscures the waveform of an inertial component, while other axes may continue to record the motion. We propose Geo, a geometric recovery model that relates short-term saturation to the local structure of a multiaxis inertial trajectory. Under inertial continuity and multiaxis geometric consistency, Geo expresses target-component increments in terms of displacement along the observable projection, provided that the auxiliary channels remain observable and the local spatial relation persists. SlopeGeo implements this relation as an online estimator, combining pre-event secant slopes with current auxiliary-plane displacement and aggregating candidate estimates through a validation-weighted median. A local error bound quantifies the contributions of slope variation, slope-estimation error and projected chord-arc discrepancy. We test the method by applying controlled software clipping to simulated signals, self-collected human motion and the INSANE and UZH-FPV flight datasets. Relative to clipped input, SlopeGeo reduces pooled overrange root-mean-square error, normalized by the clipping threshold, by 54.6%, 20.6%, 23.1% and 6.7%, respectively, achieving the lowest pooled error among the seven compared methods for each source. Geo provides a geometric basis for recovering missing measurements from existing inertial channels and extending the usable measurement range during highly dynamic motion.",
       "authority": 10,
@@ -947,7 +946,6 @@
       "category": "cs.CV",
       "published_at": "2026-11-26T19:18:10+00:00",
       "updated_at": "2026-11-26T19:18:10Z",
-      "title_zh": "工具位姿估计和跟踪需要帮助",
       "relevance": 0.14,
       "description": "Estimating the pose of a hand-held tool is particularly challenging: the hand occludes much of the tool, and the visible geometry of the tool is often insufficient to determine its 6-DoF pose due to symmetry and planar structures. Existing pose estimation methods primarily rely on the object's visual appearance and geometry, while the relationship between the hand and tool remains underutilized. We address this problem by turning the hand from a source of occlusion into a source of information for object pose estimation. Given an RGB-D sequence, our method refines the object pose through an iterative render-and-compare process that leverages object and hand masks as additional inputs, and is supervised by a loss that keeps the object's projected silhouette within the hand and object regions. We evaluate our approach on existing object pose estimation benchmarks and a newly collected motion-capture dataset of tool use. Our method consistently outperforms existing approaches across a broad range of metrics, demonstrating robust temporal consistency on challenging tool-use sequences.",
       "authority": 10,
