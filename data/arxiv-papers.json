@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:19:19.788382+00:00",
+  "generated_at": "2026-11-30T03:48:50.333924+00:00",
   "total_items": 30,
   "items": [
     {
@@ -11,7 +11,6 @@
       "category": "cs.RO",
       "published_at": "2026-11-26T11:20:47+00:00",
       "updated_at": "2026-11-26T11:20:47Z",
-      "title_zh": "模型很重要：物理交互效应揭示了可靠的、富含接触的操作学习所需的模型结构",
       "relevance": 0.32,
       "description": "A central question in embodied intelligence is what physical structure must be represented for a learning system to acquire reliable real-world skills. We study this question through a two-year investigation of 22 contact-rich insertion tasks involving connectors, sockets, keys and plugs, with tolerances from below 1 mm to the micrometre level and physical effects including pressure, deformation, interference fit, clamping and friction. We evaluate learning architectures with increasing model knowledge, from model-informed Proximal Policy Optimisation (PPO) and Soft Actor-Critic (SAC) to a fully structured approach. Mean success rises from 5.7% at the lowest level to 37.4% (PPO) and 40.2% (SAC) at the highest model-informed deep RL level, with 46.2% when selecting the better algorithm per task. The structured approach achieves 100% success across all 22 tasks at a mean speed of 1.02 executions per second, learned on real hardware in under one hour per task without simulation. We further validate the approach across four industrial assembly workflows spanning multiple manipulation classes, with at least 50 full runs per assembly and each subtask learned in under 30 minutes, without additional sensor arrays or task-specific robot-side tooling. A projected dual-arm configuration, scaled linearly from single-arm measurements under continuous operation, achieves 150-200% of human daily throughput and up to 400% of human productivity per unit labour cost. The resulting boundary is representational rather than algorithm-specific: reliable learning requires embodiment, interaction and manipulation-process structure to be represented, whether supplied explicitly or acquired by a mechanism capable of identifying it. These results show that reliable physical learning depends on whether its representation contains the structure demanded by the interaction, as well as on learner scale.",
       "authority": 10,
@@ -50,7 +49,6 @@
       "category": "cs.RO",
       "published_at": "2026-11-26T10:25:35+00:00",
       "updated_at": "2026-11-26T10:25:35Z",
-      "title_zh": "GeoAlign：提取实时机器人操作的几何先验",
       "relevance": 0.26,
       "description": "Imitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness. Large 3D vision foundation models can recover rich geometric priors directly from multi-view RGB observations, but their high computational cost precludes per-frame use in real-time control. We present GeoAlign, a spatial compression framework that distills the last-block features of VGGT into a lightweight, patch-aligned geometry tokenizer without additional 3D sensors. To integrate the resulting geometry tokens with 2D semantic features, we introduce Dual-Gated Cross-Attention, which performs input-adaptive, bidirectional alignment: geometric cues highlight spatially relevant semantic features, while semantic context selects task-relevant geometry before patch-level cross-attention. Experiments on four RoboTwin benchmark tasks and two real-world bimanual manipulation tasks show that GeoAlign outperforms simple feature concatenation, retains 89.2% of the non-deployable teacher's simulation success rate while requiring only 37.9% of its observation-encoding time, and achieves a 75.0% average success rate on the real robot.",
       "authority": 10,
@@ -284,7 +282,6 @@
       "category": "cs.RO",
       "published_at": "2026-11-26T11:23:00+00:00",
       "updated_at": "2026-11-26T11:23:00Z",
-      "title_zh": "EgoMirror：从以自我为中心的数据生成多视图机器人演示",
       "relevance": 0.26,
       "description": "General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly. Egocentric human videos offer a scalable alternative, but converting them into robot demonstrations remains challenging due to the observation gap between human egocentric views and multi-view robotic observations. To bridge this gap, we propose EgoMirror, a framework that converts egocentric human demonstrations into multi-view robot demonstrations. Our multi-view video generation model jointly generates head and wrist videos conditioned on shared 4D scene geometry, robot renderings, and human hand poses. To train this model without collecting human-robot paired data, we construct paired supervision through reverse synthesis, retargeting robot gripper motions into diverse human hand poses and reconstructing 4D scenes. We further develop an end-to-end system that converts VR-collected human videos into multi-view robot demonstrations with robot actions. Experiments on five real-world manipulation tasks show that policies trained on 50 converted human demonstrations per task achieve a 57% average success rate, comparable to 52% with the same number of real-robot demonstrations. Further experiments on spatial and texture editing highlight the potential of EgoMirror for generating diverse robot demonstrations.",
       "authority": 10,
@@ -323,7 +320,7 @@
       "category": "cs.RO",
       "published_at": "2026-11-26T09:19:46+00:00",
       "updated_at": "2026-11-26T09:19:46Z",
-      "title_zh": "RoboFACTS：用于仿真和硬件上的多机器人试验的声明性实验设计框架",
+      "title_zh": "RoboFACTS：用于模拟和硬件上的多机器人试验的声明性实验设计框架",
       "relevance": 0.26,
       "description": "Results in multi-robot research come from trials, in simulation and with physical robots. The conditions of each trial are often tracked by hand, so a trial that did not run as declared can still count as evidence and change the reported result without anyone noticing. We present RoboFACTS (Factors, A Contract, and checked Trials in Simulation and on hardware), a declarative experiment design framework. The researcher declares the factors of an experiment, their levels, and the fields that every trial must record. The framework plans the trials that are still missing, checks the setup before each trial and the recording after it, and counts only the trials that pass, in simulation and on hardware. We evaluated it with ROS 2 in four studies, in our laboratory with a quadruped robot and small drones and in simulation. In the laboratory, the checks rejected trials whose software had exited normally, and counting them would have raised the measured error of one condition by 7%. With faults injected on real robots and in simulated teams of up to 20 robots, the checks refused every faulty attempt, and in the teams the record named the faulty robot in almost every case. Faults that no working check covered were counted and changed the result. The share of laboratory recordings with a complete record rose from 6.3% to 86.2%, in part because no contract existed before. Large language models (LLMs) matched the requested design in every declaration but not in every free-form script, and an LLM coding agent declared and ran a new experiment from the documentation alone. A counted trial can be wrong only in a factor that no working check covers, and every failure we observe becomes a new check. The framework is open source, and its core fits any experiment that software runs, because it needs only a command that starts the experiment, a recorder, and a script for each check.",
       "authority": 10,
@@ -1142,7 +1139,7 @@
       "category": "cs.RO",
       "published_at": "2026-11-26T12:05:55+00:00",
       "updated_at": "2026-11-26T12:05:55Z",
-      "title_zh": "分阶段：协调远景操纵的愿景-语言-行动政策和代码即政策",
+      "title_zh": "分阶段：协调愿景-语言-行动政策和代码即政策以实现长期操纵",
       "relevance": 0.14,
       "description": "Hierarchical embodied agents for long-horizon manipulation increasingly leverage vision-language models (VLMs) to coordinate pretrained vision-language-action (VLA) policies and Code-as-Policy programs. However, executor reassignment can be coupled with objective transitions, and execution context can become inconsistent across handoffs, limiting fine-grained collaboration within an unfinished objective. We introduce STAGE, an execution framework built on global-local coordination and selective context retention. The VLM planner specifies stages based on observed task progress, each defined by a fixed instruction and a completion criterion. It determines whether to continue the current stage, advance to a new stage, or initiate a recovery stage. Within each stage, the VLM planner coordinates interleaved VLA and code execution at a shared observation interval measured in action steps. STAGE preserves VLA context across executor handoffs within a stage and reinitializes it from the current observation at stage transitions. Experiments on RoboCasa365 and LIBERO-PRO demonstrate that STAGE combines the complementary strengths of VLA policies and code-as-policy programs, outperforming standalone executors and strong agentic baselines. STAGE also achieves performance competitive with recursive self-improvement methods without relying on prior target-task exploration or the resulting memory. Further analysis highlights its potential for coordinating execution across coupled goals.",
       "authority": 10,
