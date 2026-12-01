@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-01T12:55:01.780625+00:00",
+  "generated_at": "2026-12-01T13:25:02.657259+00:00",
   "window_start": "2026-12-01T19:00:00+08:00",
-  "window_end": "2026-12-01T20:55:01.229478+08:00",
-  "total_items": 4,
+  "window_end": "2026-12-01T21:25:01.955363+08:00",
+  "total_items": 5,
   "items": [
     {
-      "id": "011608484e58ea9a4dea805a87bd5f6f824ccc1f",
-      "title": "China to Restrict Export of Advanced Robots and Development Technologies - ForkLog",
-      "title_zh": "中国将限制先进机器人和开发技术的出口 - ForkLog",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUHFMUTBfQ1JqdC0wekdZYVNWVjN4THZaaVBWVjV4R190ZW5hSDlHZjc3bElnckdfU1NhbXFpVDBBTktPZGoyZm9zMm9yVXVOdW5WTm5FcmxRZTdjcHNMT05Vc01vbkZNUjRHTDMzek56UnFfS3VTeDJCWkxlaURzeHZ1TUlJbTkzRS1xcXF5aW1ObkU2aXA0a3JzZG8?oc=5",
-      "published_at": "2026-12-01T12:19:26+00:00",
-      "category": "GN: industrial robot",
+      "id": "c0518c94222bbb28288a3b7827293f6d8f6f67f6",
+      "title": "Robotic System Advances En Bloc Pelvic Lymph Node Dissection - EMJ",
+      "title_zh": "机器人系统推进整体盆腔淋巴结清扫术 - EMJ",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQmR3dzBZQzcxVjZtME9LR2c4dHl2OENscXBnZzRpcmwxSXNvRWFUX19aTE9Zc2ZIME0xZFZrWnBGV0Z3a3hGYnV5cWtXQWZsLTBTWUlRZzdFRXp0STVQbmkyekQ2dHNzSTNrSXp6ZEw0MlA2M0xya3V6WWhJTUowZC1xeG05WWdMT0JHUnQ2aXQybWtyT29lcXhrcmZqN3pUbldn?oc=5",
+      "published_at": "2026-12-01T11:04:59+00:00",
+      "category": "GN: surgical robot",
       "gn_label": "robotics",
-      "site_name": "GN: industrial robot",
-      "source": "GN: industrial robot",
-      "site_id": "GN: industrial robot",
-      "description": "China to restrict export of advanced robots and technologies. China is implementing export controls on certain categorie",
+      "site_name": "GN: surgical robot",
+      "source": "GN: surgical robot",
+      "site_id": "GN: surgical robot",
+      "description": "Demonstrates Feasibility The procedure was performed in a 66-year-old woman with preoperatively diagnosed early-stage, p",
       "ai_score": 65.0,
       "ai_label": "robotics",
       "relevance": 0.26,
       "authority": 5,
       "depth": 8,
-      "timeliness": 24.4,
+      "timeliness": 22.7,
       "writing_value": 5,
-      "total_score": 68.4,
+      "total_score": 66.7,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -31,7 +31,7 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 24.407944901386898,
+        "tim": 22.667017198999723,
         "writing": 5,
         "depth": 8,
         "secjunk": 0,
@@ -45,6 +45,48 @@
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
       "hx_dup_penalty": -0.0
+    },
+    {
+      "id": "2734aa9707ea9ca257ff5ca42476cd9b7ea31c9c",
+      "title": "OMRON Robotics Announces Start of Orders for New LD Series Autonomous Mobile Robots - Business Wire",
+      "title_zh": "欧姆龙机器人公司宣布开始接受新型 LD 系列自主移动机器人的订单 - 美国商业资讯",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVlRpS1RMSnN6emxXT0trc0FQUU5vRDRzVUIwNkt4WV9YTGVrdVFjNzIyUUg5TGY3YTIxMkd3NjluOUo1ZDVmcGpCUEVnRmZIWXl1cW9BRE9QdmJsb0FRZlVzbGRLRl9WQkhNTFlDNWNFR1ZvTDAwN1cxTHI1c01pMS1jOW1qdlBJazhKRklDeDJrb1lVaHNZTFJnU3hVSXZ6YnFNakxSZ0ppemEyRWhEb3JueWZGWlYxclZydV9Mc2kxSjhpblZYUzY3cFNrLTA3Uzhic2pHSQ?oc=5",
+      "published_at": "2026-12-01T13:05:42+00:00",
+      "category": "GN: autonomous robot",
+      "gn_label": "robotics",
+      "site_name": "GN: autonomous robot",
+      "source": "GN: autonomous robot",
+      "site_id": "GN: autonomous robot",
+      "description": "",
+      "ai_score": 65.0,
+      "ai_label": "robotics",
+      "relevance": 0.26,
+      "authority": 5,
+      "depth": 0,
+      "timeliness": 24.7,
+      "writing_value": 0,
+      "total_score": 52.0,
+      "_hx": {
+        "topic": 0,
+        "conflict": 0,
+        "data": 0,
+        "pr_pen": 0,
+        "rel": 26.0,
+        "auth": 5,
+        "tim": 24.67896164344417,
+        "writing": 0,
+        "depth": 0,
+        "secjunk": 0,
+        "junk": 0,
+        "dup_pen": 3.7,
+        "dup_of": false
+      },
+      "hx_topic": 0,
+      "hx_conflict": 0,
+      "hx_data": 0,
+      "hx_pr_penalty": 0,
+      "hx_secjunk_penalty": 0,
+      "hx_dup_penalty": -3.7
     },
     {
       "id": "8b0bacabb073e748723509b95f681bb16e0b5ab4",
@@ -65,7 +107,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 48.9,
+      "total_score": 49.3,
       "_hx": {
         "topic": 10,
         "conflict": 10,
@@ -78,7 +120,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 3.1,
+        "dup_pen": 2.7,
         "dup_of": false
       },
       "hx_topic": 10,
@@ -86,7 +128,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -3.1
+      "hx_dup_penalty": -2.7
     },
     {
       "id": "208c2fd8c97bdeeaeb6c4f9e6bed57a3c085cfdd",
@@ -107,7 +149,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 41.9,
+      "total_score": 40.7,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -120,7 +162,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 2.1,
+        "dup_pen": 3.3,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -128,7 +170,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -2.1
+      "hx_dup_penalty": -3.3
     },
     {
       "id": "7c431a3b58b4ebfda46dd0a75a6ba393db128b61",
@@ -149,7 +191,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 39.5,
+      "total_score": 39.2,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -162,7 +204,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 2.5,
+        "dup_pen": 2.8,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -170,7 +212,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -2.5
+      "hx_dup_penalty": -2.8
     }
   ],
   "fallback_used": false
