@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:28:08.982802+00:00",
+  "generated_at": "2026-12-01T04:54:42.195568+00:00",
   "total_items": 30,
   "items": [
     {
@@ -440,6 +440,7 @@
       "category": "cs.RO",
       "published_at": "2026-11-28T13:02:34+00:00",
       "updated_at": "2026-11-28T13:02:34Z",
+      "title_zh": "ProgressFlip：通过人为干预学习长期任务的框架级相对进度",
       "relevance": 0.26,
       "description": "Post-training of robot foundation models increasingly relies on mixed-quality interaction data, which interleaves autonomous rollouts, failure-prone behaviors, and manual recoveries within single trajectories. Exploiting such data requires fine-grained credit assignment, yet accurately evaluating real failure states remains challenging, especially for long-horizon tasks where failures can emerge at any subtask stage. We observe a key phenomenon in human intervention data where task progress degrades as the policy enters a failure and resumes advancement once human recovery begins. Building on this insight, we present ProgressFlip, a progress reward modeling framework that quantifies relative progress through signed temporal offsets between observation pairs. Trained on both expert demonstrations and human intervention data, \\method provides scalable, frame-level supervision on real physical failures and recoveries without manual annotation. We further introduce Quality-Difficulty Weighted Behavior Cloning (QDW-BC) to resolve stage-level budget imbalance by weighting policy updates with both frame progress and stage difficulty. Across four RoboDojo simulation tasks and two multi-stage real-world tasks, our method improves the average success rate by 11.6% over the state-of-the-art baseline. Specifically, it achieves 90.0% success on table clearing and 76.7% on whiskey sour making, compared with 6.7% and 0% for vanilla BC. Project page: https://progressflip.github.io/",
       "authority": 10,
@@ -673,6 +674,7 @@
       "category": "cs.RO",
       "published_at": "2026-11-28T15:41:49+00:00",
       "updated_at": "2026-11-28T15:41:49Z",
+      "title_zh": "机器人领域受限世界模型规划的封闭式动作投影",
       "relevance": 0.26,
       "description": "Physical control systems face hard constraints at every manipulation step, such as strict bounds on contact force and velocity. However, existing reward-driven reinforcement learning struggles to enforce these limits. This challenge is compounded in practice because constraint satisfaction depends not only on the high-level predicted action, but also on the low-level controller's live state during execution. To bridge this gap, we introduce CAP (Closed-form Action Projection), a modular layer that imposes hard, state-dependent action constraints on learned policies and world-model planners. At each control step, CAP derives an admissible action set in closed form from the live controller state and projects the proposed action onto it without any online optimization or a learned constraint model, provably guaranteeing constraint satisfaction. To resolve the geometric ambiguity inherent in pure proprioception, we integrate a world model that processes environmental observations, such as wrist depth, during impedance control. Evaluations on three representative contact-rich manufacturing tasks, peg insertion, gear meshing and nut threading, demonstrate that CAP strictly prevents force limit violations at every step while maintaining high task success rates, achieving significant improvement against the state-of-the-art neural baselines.",
       "authority": 10,
@@ -711,6 +713,7 @@
       "category": "cs.RO",
       "published_at": "2026-11-28T13:14:39+00:00",
       "updated_at": "2026-11-28T13:14:39Z",
+      "title_zh": "视觉-语言-动作基础模型是否可以推广到移动机器人导航？",
       "relevance": 0.26,
       "description": "Vision-language-action (VLA) models are emerging as robot foundation policies, yet their generalization beyond manipulation remains insufficiently understood. Mobile robot navigation provides a complementary test because policies must map visual observations, proprioceptive state, and language instructions to closed-loop linear and angular velocity commands under changes in geometry, scene, target semantics, command order, and sensing modality. We introduce a unified benchmark for VLA-based mobile navigation with five task categories: primitive motion control, trajectory extension, compositional navigation, semantic goal grounding, and safety-constrained navigation with modality dropout. The benchmark defines controlled in-distribution (ID) and out-of-distribution (OOD) evaluations over spatial, visual, semantic, procedural, and sensor-modality shifts. We fine-tune and compare GR00T N1.6, pi0.5, OpenVLA-OFT, SmolVLA, and ACT as end-to-end navigation policies, and validate a selected policy on a physical mobile robot. Results show that GR00T achieves the strongest ID performance and the most reliable closed-loop navigation, while pi0.5 is more robust to some procedural command shifts. Across models, visual shifts such as new scenes or camera views are generally less disruptive than semantic target changes, ordered-command changes, and robot-state shifts. Modality dropout in obstacle-navigation experiments indicates different sensing biases: GR00T depends more on proprioceptive state, whereas pi0.5 is more sensitive to visual inputs. These findings show that current VLAs can be adapted to mobile navigation, but robust generalization remains limited by state-action grounding, semantic grounding, procedural composition, and sensor dependence.",
       "authority": 10,
@@ -788,6 +791,7 @@
       "category": "cs.CV",
       "published_at": "2026-11-28T15:14:49+00:00",
       "updated_at": "2026-11-28T15:14:49Z",
+      "title_zh": "TriLICT：原生 LiDAR 图像和相机融合，实现强大的语义分割",
       "relevance": 0.14,
       "description": "Rapid advancements in automotive LiDAR hardware, exemplified by its custom L3 digital LiDAR chip, enable high-resolution, multi-channel native LiDAR images(e.g., range, signal, reflectivity, and near-infrared), moving beyond traditional 3D-point-to-2D-image projections. As LiDAR is an active sensing modality, these representations are largely invariant to ambient illumination, providing complementary information when camera imagery is degraded under nighttime conditions. However, how to best exploit these native LiDAR images for dense prediction and fuse them with RGB imagery, remains under-explored. Hence, we present TriLICT(Tri-LiDAR Image and Camera Transformer), a dual-stream transformer framework which employs parallel encoders to process a three-channel LiDAR image alongside a camera-based RGB input for semantic segmentation. We systematically train and evaluate independent models for different modality combinations and sensing scenarios. Experiments across daytime and nighttime conditions show that our dual-fusion model achieves substantial improvements over the conventional RGB baseline in nighttime scenarios, increasing mIoU from 52.6% to 74.0% with a ViT-Base/16 backbone while matching the baseline in daytime. To facilitate further research in multimodal perception using native multi-channel LiDAR imagery, we also contribute a publicly available annotated semantic segmentation dataset featuring synchronized RGB and multi-channel LiDAR images.",
       "authority": 10,
@@ -826,6 +830,7 @@
       "category": "cs.RO",
       "published_at": "2026-11-28T13:28:08+00:00",
       "updated_at": "2026-11-28T13:28:08Z",
+      "title_zh": "Subterra：GNSS 拒绝隧道导航的开源验证基准",
       "relevance": 0.14,
       "description": "Underground and subway tunnels are among the hardest settings for autonomous navigation: they are Global Navigation Satellite System (GNSS) denied because no satellite signal penetrates the surrounding rock, and geometrically degenerate - long, featureless, near-uniform cross-sections offer almost no landmarks, so onboard state estimation drifts along the tunnel axis. We present Subterra, an open-source benchmark for GNSS-denied tunnel navigation whose difficulty is inherited rather than designed: its geometry is reconstructed directly from real LiDAR in the GEODE dataset and released as a MuJoCo environment with a Gymnasium-compatible POMDP interface. The reconstructed bore is a 351 m swept tunnel; observations come from a noisy planar LiDAR and a drifting odometry model, and a Unitree B2 quadruped is provided as a locomotion embodiment. A reproducible 18-category, 199-metric suite scores the reconstruction at a global 97.1% fidelity, with a 2.46 cm synthetic-LiDAR surface error against the real reference. As a usability check, a PPO agent trained end-to-end in Subterra reaches a mean rolling coverage of 90.02% +/- 0.01% on all five seeds, confirming that the benchmark is hard yet learnable.",
       "authority": 10,
