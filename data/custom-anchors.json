@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-01T12:24:58.495895+00:00",
+  "generated_at": "2026-12-01T12:55:01.780625+00:00",
   "window_start": "2026-12-01T19:00:00+08:00",
-  "window_end": "2026-12-01T20:24:58.175994+08:00",
+  "window_end": "2026-12-01T20:55:01.229478+08:00",
   "total_items": 4,
   "items": [
     {
-      "id": "655333326a5bc66026735781995c4f42ad32fe41",
-      "title": "MES Releases Manufacturing Guidance for Autonomous Mobile Robot Drive, Battery, Sensor, Chassis and Charging Components - PR Newswire",
-      "title_zh": "MES 发布自主移动机器人驱动器、电池、传感器、底盘和充电组件制造指南 - 美通社PR-Newswire",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcE0wVEhCNHVhc3Q3X1lHUjRyUkhESWdydlphelU1ZTg2czdYUUdhQXRQeFR6ODhib05UMUczZFRwX09oRTBlMW1hWjEtRF9IZjRLanVjcl8xaTd1WmJ5UjNVV0VzdkgyS0xNUmtJR29VUE5UTjNId3k1VnpIcndORHduTmJTZmJuRlBGVE5jV2hjLUNnVnVEWFc0dWZKZXN5MzFaNGlXaEFsN3ZCWUdsdUFnaVFrd1lTWVBmbVhZZFJxUnhBdlNqNVp5dlZyNHdpVTV6TmptOE81Y3ZhcDY4azgtOVo2STZQbXZFNDkwdjlBTi1oN05lOE5CZnpVaWh3SkE?oc=5",
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "category": "GN: autonomous robot",
+      "id": "011608484e58ea9a4dea805a87bd5f6f824ccc1f",
+      "title": "China to Restrict Export of Advanced Robots and Development Technologies - ForkLog",
+      "title_zh": "中国将限制先进机器人和开发技术的出口 - ForkLog",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUHFMUTBfQ1JqdC0wekdZYVNWVjN4THZaaVBWVjV4R190ZW5hSDlHZjc3bElnckdfU1NhbXFpVDBBTktPZGoyZm9zMm9yVXVOdW5WTm5FcmxRZTdjcHNMT05Vc01vbkZNUjRHTDMzek56UnFfS3VTeDJCWkxlaURzeHZ1TUlJbTkzRS1xcXF5aW1ObkU2aXA0a3JzZG8?oc=5",
+      "published_at": "2026-12-01T12:19:26+00:00",
+      "category": "GN: industrial robot",
       "gn_label": "robotics",
-      "site_name": "GN: autonomous robot",
-      "source": "GN: autonomous robot",
-      "site_id": "GN: autonomous robot",
-      "description": "",
+      "site_name": "GN: industrial robot",
+      "source": "GN: industrial robot",
+      "site_id": "GN: industrial robot",
+      "description": "China to restrict export of advanced robots and technologies. China is implementing export controls on certain categorie",
       "ai_score": 65.0,
       "ai_label": "robotics",
       "relevance": 0.26,
       "authority": 5,
-      "depth": 0,
-      "timeliness": 23.6,
-      "writing_value": 0,
-      "total_score": 54.6,
+      "depth": 8,
+      "timeliness": 24.4,
+      "writing_value": 5,
+      "total_score": 68.4,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -31,9 +31,9 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 23.584974139001634,
-        "writing": 0,
-        "depth": 0,
+        "tim": 24.407944901386898,
+        "writing": 5,
+        "depth": 8,
         "secjunk": 0,
         "junk": 0,
         "dup_pen": 0.0,
@@ -65,7 +65,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 48.2,
+      "total_score": 48.9,
       "_hx": {
         "topic": 10,
         "conflict": 10,
@@ -78,7 +78,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 3.8,
+        "dup_pen": 3.1,
         "dup_of": false
       },
       "hx_topic": 10,
@@ -86,7 +86,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -3.8
+      "hx_dup_penalty": -3.1
     },
     {
       "id": "208c2fd8c97bdeeaeb6c4f9e6bed57a3c085cfdd",
@@ -107,7 +107,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 41.5,
+      "total_score": 41.9,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -120,7 +120,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 2.5,
+        "dup_pen": 2.1,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -128,7 +128,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -2.5
+      "hx_dup_penalty": -2.1
     },
     {
       "id": "7c431a3b58b4ebfda46dd0a75a6ba393db128b61",
@@ -149,7 +149,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 38.5,
+      "total_score": 39.5,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -162,7 +162,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 3.5,
+        "dup_pen": 2.5,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -170,7 +170,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -3.5
+      "hx_dup_penalty": -2.5
     }
   ],
   "fallback_used": false
