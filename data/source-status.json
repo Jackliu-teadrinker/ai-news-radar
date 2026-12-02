@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:28:20.414074+00:00",
+  "generated_at": "2026-12-02T00:59:15.869928+00:00",
   "feeds": [
     {
       "feed": "国外具身智能资讯",
@@ -9,52 +9,59 @@
       "error": null
     },
     {
-      "feed": "国内具身智能资讯",
+      "feed": "国内脑机接口资讯",
       "success": true,
-      "items_total": 102,
-      "items_unique": 102,
+      "items_total": 88,
+      "items_unique": 88,
       "error": null
     },
     {
       "feed": "国外脑机接口资讯",
-      "success": true,
-      "items_total": 81,
-      "items_unique": 81,
-      "error": null
-    },
-    {
-      "feed": "国内脑机接口资讯",
       "success": true,
       "items_total": 100,
       "items_unique": 100,
       "error": null
     },
     {
-      "feed": "国外人形机器人资讯",
+      "feed": "国外物理AI资讯",
       "success": true,
       "items_total": 100,
       "items_unique": 99,
       "error": null
     },
     {
-      "feed": "国外物理AI资讯",
+      "feed": "国外人形机器人资讯",
       "success": true,
-      "items_total": 100,
-      "items_unique": 95,
+      "items_total": 101,
+      "items_unique": 97,
       "error": null
     },
     {
       "feed": "国内人形机器人资讯",
       "success": true,
-      "items_total": 101,
-      "items_unique": 91,
+      "items_total": 102,
+      "items_unique": 100,
+      "error": null
+    },
+    {
+      "feed": "国内具身智能资讯",
+      "success": true,
+      "items_total": 102,
+      "items_unique": 94,
       "error": null
     },
     {
       "feed": "国外机器人资讯",
       "success": true,
       "items_total": 102,
-      "items_unique": 74,
+      "items_unique": 76,
+      "error": null
+    },
+    {
+      "feed": "国内机器人资讯",
+      "success": true,
+      "items_total": 100,
+      "items_unique": 76,
       "error": null
     },
     {
@@ -62,6 +69,13 @@
       "success": true,
       "items_total": 100,
       "items_unique": 96,
+      "error": null
+    },
+    {
+      "feed": "GN: 傅利叶资本",
+      "success": true,
+      "items_total": 9,
+      "items_unique": 9,
       "error": null
     },
     {
@@ -74,29 +88,15 @@
     {
       "feed": "GN: Noetix 松延",
       "success": true,
-      "items_total": 12,
-      "items_unique": 12,
-      "error": null
-    },
-    {
-      "feed": "国内机器人资讯",
-      "success": true,
-      "items_total": 100,
-      "items_unique": 75,
-      "error": null
-    },
-    {
-      "feed": "GN: 傅利叶资本",
-      "success": true,
-      "items_total": 9,
-      "items_unique": 9,
+      "items_total": 43,
+      "items_unique": 43,
       "error": null
     },
     {
       "feed": "GN: 智元资本",
       "success": true,
-      "items_total": 21,
-      "items_unique": 20,
+      "items_total": 67,
+      "items_unique": 67,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "feed": "GN: 宇树资本",
       "success": true,
       "items_total": 100,
-      "items_unique": 99,
+      "items_unique": 98,
       "error": null
     }
   ],
@@ -122,51 +122,63 @@
       "success": true
     },
     {
-      "site_id": "国内具身智能资讯",
-      "site_name": "国内具身智能资讯",
-      "item_count": 102,
+      "site_id": "国内脑机接口资讯",
+      "site_name": "国内脑机接口资讯",
+      "item_count": 88,
       "success": true
     },
     {
       "site_id": "国外脑机接口资讯",
       "site_name": "国外脑机接口资讯",
-      "item_count": 81,
-      "success": true
-    },
-    {
-      "site_id": "国内脑机接口资讯",
-      "site_name": "国内脑机接口资讯",
       "item_count": 100,
-      "success": true
-    },
-    {
-      "site_id": "国外人形机器人资讯",
-      "site_name": "国外人形机器人资讯",
-      "item_count": 99,
       "success": true
     },
     {
       "site_id": "国外物理AI资讯",
       "site_name": "国外物理AI资讯",
-      "item_count": 95,
+      "item_count": 99,
+      "success": true
+    },
+    {
+      "site_id": "国外人形机器人资讯",
+      "site_name": "国外人形机器人资讯",
+      "item_count": 97,
       "success": true
     },
     {
       "site_id": "国内人形机器人资讯",
       "site_name": "国内人形机器人资讯",
-      "item_count": 91,
+      "item_count": 100,
+      "success": true
+    },
+    {
+      "site_id": "国内具身智能资讯",
+      "site_name": "国内具身智能资讯",
+      "item_count": 94,
       "success": true
     },
     {
       "site_id": "国外机器人资讯",
       "site_name": "国外机器人资讯",
-      "item_count": 74,
+      "item_count": 76,
+      "success": true
+    },
+    {
+      "site_id": "国内机器人资讯",
+      "site_name": "国内机器人资讯",
+      "item_count": 76,
       "success": true
     },
     {
       "site_id": "国内物理AI资讯",
       "site_name": "国内物理AI资讯",
       "item_count": 96,
+      "success": true
+    },
+    {
+      "site_id": "GN: 傅利叶资本",
+      "site_name": "GN: 傅利叶资本",
+      "item_count": 9,
       "success": true
     },
     {
@@ -178,25 +190,13 @@
     {
       "site_id": "GN: Noetix 松延",
       "site_name": "GN: Noetix 松延",
-      "item_count": 12,
-      "success": true
-    },
-    {
-      "site_id": "国内机器人资讯",
-      "site_name": "国内机器人资讯",
-      "item_count": 75,
-      "success": true
-    },
-    {
-      "site_id": "GN: 傅利叶资本",
-      "site_name": "GN: 傅利叶资本",
-      "item_count": 9,
+      "item_count": 43,
       "success": true
     },
     {
       "site_id": "GN: 智元资本",
       "site_name": "GN: 智元资本",
-      "item_count": 20,
+      "item_count": 67,
       "success": true
     },
     {
@@ -208,7 +208,7 @@
     {
       "site_id": "GN: 宇树资本",
       "site_name": "GN: 宇树资本",
-      "item_count": 99,
+      "item_count": 98,
       "success": true
     }
   ],
@@ -224,9 +224,9 @@
     "total_feeds": 16,
     "successful_feeds": 16,
     "failed_feeds": 0,
-    "total_items": 1100,
-    "deduplicated": 79,
-    "noise_filtered": 63,
+    "total_items": 1183,
+    "deduplicated": 75,
+    "noise_filtered": 71,
     "short_filtered": 0
   }
 }
