@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T23:03:44.876676+00:00",
+  "generated_at": "2026-12-03T23:37:14.960891+00:00",
   "total_items": 30,
   "items": [
     {
@@ -401,7 +401,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-02T15:22:36+00:00",
       "updated_at": "2026-12-02T15:22:36Z",
-      "title_zh": "用于经股截肢者步态预测的去绕过逆动力学：一项试点研究",
+      "title_zh": "用于经股截肢者步态预测的去绕道逆动力学：一项试点研究",
       "relevance": 0.24,
       "description": "Bypass sockets allow able-bodied participants to test transfemoral prostheses, but the intact shank and foot and the bypass frame add mass and inertia whose effect on joint moments has not been quantified. We developed a sagittal-plane inverse dynamics model to evaluate the effect of adding or removing the bypass masses while keeping the whole-body residual unchanged. The model was validated and shown to reproduce the published joint moments of 18 transfemoral (TF) amputees. Adding a virtual bypass to these data increased the ipsilateral hip extension moment in late swing by up to 79% of its peak and also changed the contralateral moments. In a pilot, one able-bodied participant walked on a bypass with a microprocessor knee with nine added-mass and knee-height conditions. The added mass resulted in increased vertical GRF across all knee heights, while little effect on residual was found, supporting our use of the model. Removing the bypass masses from the pilot data shifted all ipsilateral joint moments toward TF gait, most strongly at the knee ($r^2$ 0.83 to 0.94). However, the hip remained closest to TF amputees using handrails and to able-bodied gait, and the contralateral moments moved away from all references. Our novel De-Bypassing method corrects the mechanics of the bypass to enable improved comparison with TF gait for evaluation of prosthetic limbs.",
       "authority": 10,
@@ -986,7 +986,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-02T16:25:34+00:00",
       "updated_at": "2026-12-02T16:25:34Z",
-      "title_zh": "跨模式信息传递的关系介导的注意力",
+      "title_zh": "跨模式信息传输的关系介导的注意力",
       "relevance": 0.14,
       "description": "Multimodal models commonly use cross attention to transfer information from one modality to another. However, as noted in prior work, standard cross attention matches and aggregates tokens, leaving relational information implicit in the transferred content. We introduce Relation-Mediated Attention (RMA), an extensible three-stage framework for cross-modal information transfer that supports constructing and composing relation computations alongside native cross attention. It constructs relation tokens within modalities, uses them for cross-modal interaction, and integrates the resulting readouts into native cross attention outputs or existing relation tokens. Within this framework, we construct relations across time to use dynamic cues from real-world signals. We introduce $Δ$-RoPE to organize these relations and their cross-modal use by encoding each relation's time span and position on a shared physical timeline. Across five multimodal models, RMA with $Δ$-RoPE improves performance in robotic manipulation and multimodal generation, with results such as FastWAM's 99.05% success on LIBERO (+0.70 pp). Ablations examine RMA's construction and interaction choices. For example, adding the same cross-modal relation update in ME-Dex improves RoboTwin Random success for one RMA construction (+8.34 pp) but reduces it for another (-4.28 pp), compared with each configuration without the update. These results support constructing and composing relation tokens as an effective way to extend cross attention. We provide implementation details for RMA across all five models in the supplementary code and will release the corresponding model checkpoints.",
       "authority": 10,
