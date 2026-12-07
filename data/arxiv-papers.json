@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:20:22.132692+00:00",
+  "generated_at": "2026-12-07T13:50:51.185911+00:00",
   "total_items": 30,
   "items": [
     {
@@ -128,7 +128,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-04T16:14:48+00:00",
       "updated_at": "2026-12-04T16:14:48Z",
-      "title_zh": "MorphMPC：通过可微分接触模型预测控制实现跨实施例的形态感知灵活性转移",
+      "title_zh": "MorphMPC：通过可微分接触模型预测控制在实施例之间进行形态感知的灵活性转移",
       "relevance": 0.26,
       "description": "Transferring human manipulation demonstrations across robot embodiments offers a scalable alternative to collecting robot-specific demonstrations, but differences in contact geometry and actuation make such transfer challenging. We present MorphMPC, a morphology-aware framework that formulates adaptive contact assignment and differentiable contact model predictive control as a bilevel optimization problem. The outer level selects human-to-robot correspondences of contact sites based on closed-loop manipulation performance, while the inner level optimizes robot controls through differentiable contact dynamics. The same contact-implicit MPC formulation supports closed-loop execution on hardware without requiring a simulation-trained policy to be transferred or adapted. We evaluate MorphMPC on 12 simulated manipulation tasks across a four-finger dexterous hand, reduced-finger configurations, and a parallel-jaw gripper. The results show improved task success and tracking accuracy through adaptive contact assignment, particularly when fewer robot fingers are available. Average per-demonstration retargeting time yields an approximately 85x speedup over the RL-based pipeline. Physical experiments achieve 82.5% task success, compared with 47.5% for a fixed-correspondence sampling-based baseline. These results demonstrate the potential to scale human demonstration reuse across robot morphologies within a shared contact-aware control framework.",
       "authority": 10,
