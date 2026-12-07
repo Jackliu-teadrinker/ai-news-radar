@@ -1,6 +1,6 @@
 ﻿# 机器人新闻雷达 · 本地数据仓（路线 L）
 
-站点：https://jackliu-teadrinker.github.io/ai-news-radar/
+站点：https://jackliu-teadrinker.github.io/ai-news-radar-v2/
 本目录是这个雷达的数据主权所在：**全量档案与抓取状态只在这里**，GitHub 上只保留站点需要读的快照。
 
 ## 目录结构

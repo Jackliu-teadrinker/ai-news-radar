@@ -37,7 +37,7 @@ PY
 # 晚于 Actions push 落地 -> "! rejected 非 fast-forward" 的莫名终止 (10/12 根因)。
 # 拉不到远端视为 stale (99999)，宁可本地补一刀，不让安全网静默失效。
 GATE_AFTER_MIN=40
-REMOTE_AGE=$(curl -s --max-time 20 "https://jackliu-teadrinker.github.io/ai-news-radar/data/latest-24h-min.json?cb=$(date +%s)" 2>/dev/null | python -c "
+REMOTE_AGE=$(curl -s --max-time 20 "https://jackliu-teadrinker.github.io/ai-news-radar-v2/data/latest-24h-min.json?cb=$(date +%s)" 2>/dev/null | python -c "
 import sys, json
 from datetime import datetime, timezone
 try:

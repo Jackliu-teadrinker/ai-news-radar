@@ -24,7 +24,7 @@ cd workers/radar-watchdog
 npm i -g wrangler          # 或 npx wrangler
 wrangler login
 
-# PAT：fine-grained，Repository access 选 ai-news-radar，权限 Actions = Read and write
+# PAT：fine-grained，Repository access 选 ai-news-radar-v2，权限 Actions = Read and write
 wrangler secret put GH_PAT
 wrangler secret put ALERT_WEBHOOK_URL   # 可选，接收 {"text": "..."}，企业微信/飞书/Telegram 中转都行
 
@@ -45,7 +45,7 @@ schtasks /create /tn "radar-watchdog" /sc minute /mo 30 /f `
 
 ## 收到告警时怎么办
 
-1. 打开 <https://github.com/Jackliu-teadrinker/ai-news-radar/actions>，看顶部黄条
+1. 打开 <https://github.com/Jackliu-teadrinker/ai-news-radar-v2/actions>，看顶部黄条
    「Workflows are not currently being run on this fork due to the scale of GitHub Actions usage」。
 2. 点黄条里的 re-enable（只能界面点，API 的 `PUT /actions/permissions` 对 fork 熔断无效）。
 3. 再跑一次 `curl .../check`，确认 `dispatch_ok` 且 age 回落。

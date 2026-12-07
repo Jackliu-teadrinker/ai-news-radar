@@ -1,10 +1,10 @@
 # 🤖 AI News Radar
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-green?style=flat-square)](https://jackliu-teadrinker.github.io/ai-news-radar/)
-[![Actions](https://img.shields.io/badge/Actions-Running-blue?style=flat-square)](https://github.com/Jackliu-teadrinker/ai-news-radar/actions)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-green?style=flat-square)](https://jackliu-teadrinker.github.io/ai-news-radar-v2/)
+[![Actions](https://img.shields.io/badge/Actions-Running-blue?style=flat-square)](https://github.com/Jackliu-teadrinker/ai-news-radar-v2/actions)
 [![Self-Healing](https://img.shields.io/badge/Watchdog-Dual--Layer-orange?style=flat-square)](#双层自愈看门狗)
 
-[English](README.en.md) · [在线访问](https://jackliu-teadrinker.github.io/ai-news-radar/)
+[English](README.en.md) · [在线访问](https://jackliu-teadrinker.github.io/ai-news-radar-v2/)
 
 ---
 
@@ -72,13 +72,13 @@ GitHub Actions 的 schedule 存在平台级**间歇性掉拍**问题（可能延
 
 ## 快速开始
 
-访问主页：https://jackliu-teadrinker.github.io/ai-news-radar/
+访问主页：https://jackliu-teadrinker.github.io/ai-news-radar-v2/
 
 本地运行：
 
 ```bash
-git clone https://github.com/Jackliu-teadrinker/ai-news-radar.git
-cd ai-news-radar
+git clone https://github.com/Jackliu-teadrinker/ai-news-radar-v2.git
+cd ai-news-radar-v2
 pip install -r requirements.txt
 python scripts/update_news.py --output-dir data --window-hours 24
 python -m http.server 8080
@@ -96,14 +96,14 @@ python -m http.server 8080
 
 ```bash
 # Pages 数据新鲜度（破缓存）
-curl -s "https://jackliu-teadrinker.github.io/ai-news-radar/data/latest-24h-min.json?cb=$(date +%s)" \
+curl -s "https://jackliu-teadrinker.github.io/ai-news-radar-v2/data/latest-24h-min.json?cb=$(date +%s)" \
   | python -c "import sys,json; d=json.load(sys.stdin); print(d.get('generated_at'), d.get('total_items'), 'items')"
 
 # 云端 keeper 最近运行
-gh run list -R Jackliu-teadrinker/ai-news-radar --workflow=keeper.yml --limit 5
+gh run list -R Jackliu-teadrinker/ai-news-radar-v2 --workflow=keeper.yml --limit 5
 
 # 主任务最近运行
-gh run list -R Jackliu-teadrinker/ai-news-radar --workflow=update-news.yml --limit 5
+gh run list -R Jackliu-teadrinker/ai-news-radar-v2 --workflow=update-news.yml --limit 5
 ```
 
 ---

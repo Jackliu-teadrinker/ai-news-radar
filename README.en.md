@@ -1,10 +1,10 @@
 # 🤖 AI News Radar — Humanoid Robot & Embodied AI News Radar
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-green?style=flat-square)](https://jackliu-teadrinker.github.io/ai-news-radar/)
-[![Actions](https://img.shields.io/badge/Actions-Running-blue?style=flat-square)](https://github.com/Jackliu-teadrinker/ai-news-radar/actions)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-green?style=flat-square)](https://jackliu-teadrinker.github.io/ai-news-radar-v2/)
+[![Actions](https://img.shields.io/badge/Actions-Running-blue?style=flat-square)](https://github.com/Jackliu-teadrinker/ai-news-radar-v2/actions)
 [![Self-Healing](https://img.shields.io/badge/Watchdog-Dual--Layer-orange?style=flat-square)](#dual-layer-self-healing-watchdog)
 
-[中文版](README.md) · [Live Site](https://jackliu-teadrinker.github.io/ai-news-radar/)
+[中文版](README.md) · [Live Site](https://jackliu-teadrinker.github.io/ai-news-radar-v2/)
 
 ---
 
@@ -74,13 +74,13 @@ On duty whenever the local machine is on: a Hermes cron runs `radar_watchdog_v2.
 
 ## Quick Start
 
-Visit: https://jackliu-teadrinker.github.io/ai-news-radar/
+Visit: https://jackliu-teadrinker.github.io/ai-news-radar-v2/
 
 Run locally:
 
 ```bash
-git clone https://github.com/Jackliu-teadrinker/ai-news-radar.git
-cd ai-news-radar
+git clone https://github.com/Jackliu-teadrinker/ai-news-radar-v2.git
+cd ai-news-radar-v2
 pip install -r requirements.txt
 python scripts/update_news.py --output-dir data --window-hours 24
 python -m http.server 8080
@@ -98,14 +98,14 @@ Edit `feeds/follow.example.opml` (main block) or `feeds/custom.opml` (curated an
 
 ```bash
 # Pages data freshness (cache-busted)
-curl -s "https://jackliu-teadrinker.github.io/ai-news-radar/data/latest-24h-min.json?cb=$(date +%s)" \
+curl -s "https://jackliu-teadrinker.github.io/ai-news-radar-v2/data/latest-24h-min.json?cb=$(date +%s)" \
   | python -c "import sys,json; d=json.load(sys.stdin); print(d.get('generated_at'), d.get('total_items'), 'items')"
 
 # Recent cloud keeper runs
-gh run list -R Jackliu-teadrinker/ai-news-radar --workflow=keeper.yml --limit 5
+gh run list -R Jackliu-teadrinker/ai-news-radar-v2 --workflow=keeper.yml --limit 5
 
 # Recent main workflow runs
-gh run list -R Jackliu-teadrinker/ai-news-radar --workflow=update-news.yml --limit 5
+gh run list -R Jackliu-teadrinker/ai-news-radar-v2 --workflow=update-news.yml --limit 5
 ```
 
 ---

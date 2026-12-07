@@ -44,8 +44,8 @@ jobs:
           # 2026-11-17 修复：latest-24h-min.json 的 generated_at 自 11-09 起被"今日定版"
           # 冻结在当天首次版面时刻（当天不再更新），拿它判 freshness 会整天误报 stale。
           # 真实更新时间在按日分片索引 data/days/index.json 里 —— 索引优先、24h 快照兜底。
-          PAGES_INDEX = "https://jackliu-teadrinker.github.io/ai-news-radar/data/days/index.json"
-          PAGES_MIN = "https://jackliu-teadrinker.github.io/ai-news-radar/data/latest-24h-min.json"
+          PAGES_INDEX = "https://jackliu-teadrinker.github.io/ai-news-radar-v2/data/days/index.json"
+          PAGES_MIN = "https://jackliu-teadrinker.github.io/ai-news-radar-v2/data/latest-24h-min.json"
           # 2026-09-30: keeper 改 15min 拍，主任务 */30 拍数据落点 ≈ 拍点前 13min，
           # age 45min 内属正常节奏（与本地 watchdog WARN=45 对齐）；busy-check 窗口 25min 防连环 dispatch。
           STALE_AFTER_MIN = 45

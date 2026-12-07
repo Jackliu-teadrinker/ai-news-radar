@@ -38,7 +38,7 @@ def _ensure_local_files():
         import urllib.request
         try:
             req = urllib.request.Request(
-                'https://raw.githubusercontent.com/Jackliu-teadrinker/ai-news-radar/master/scripts/update_news.py',
+                'https://raw.githubusercontent.com/Jackliu-teadrinker/ai-news-radar-v2/master/scripts/update_news.py',
                 headers={'User-Agent': 'Mozilla/5.0'}
             )
             with urllib.request.urlopen(req, timeout=15) as resp:
@@ -159,7 +159,7 @@ class ScriptSyntaxTest(unittest.TestCase):
             import urllib.request
             try:
                 req = urllib.request.Request(
-                    'https://raw.githubusercontent.com/Jackliu-teadrinker/ai-news-radar/master/scripts/update_news.py',
+                    'https://raw.githubusercontent.com/Jackliu-teadrinker/ai-news-radar-v2/master/scripts/update_news.py',
                     headers={'User-Agent': 'Mozilla/5.0'}
                 )
                 with urllib.request.urlopen(req, timeout=15) as resp:
@@ -301,7 +301,7 @@ class WorkflowYmlTest(unittest.TestCase):
             import urllib.request, base64
             try:
                 req = urllib.request.Request(
-                    'https://raw.githubusercontent.com/Jackliu-teadrinker/ai-news-radar/master/.github/workflows/update-news.yml',
+                    'https://raw.githubusercontent.com/Jackliu-teadrinker/ai-news-radar-v2/master/.github/workflows/update-news.yml',
                     headers={'User-Agent': 'Mozilla/5.0'}
                 )
                 with urllib.request.urlopen(req, timeout=15) as resp:

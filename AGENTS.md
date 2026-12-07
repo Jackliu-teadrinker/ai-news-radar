@@ -34,13 +34,13 @@ python -m http.server 8080
 # 打开 http://localhost:8080
 
 # 手动触发 GitHub Actions
-gh workflow run update-news.yml --repo Jackliu-teadrinker/ai-news-radar
+gh workflow run update-news.yml --repo Jackliu-teadrinker/ai-news-radar-v2
 ```
 
 ## 项目结构
 
 ```
-ai-news-radar/
+ai-news-radar-v2/
 ├── feeds/follow.example.opml    # RSS 信源
 ├── scripts/update_news.py       # 采集脚本
 ├── data/*.json                 # 输出数据
