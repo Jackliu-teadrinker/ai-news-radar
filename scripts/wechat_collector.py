@@ -85,7 +85,7 @@ def is_stale_wechat_title(title: str) -> bool:
     return False
 
 # ── AI HOT 聚合源（公众号文章抓取） ─────────────────────────────
-# 参考 LearnPrompt/ai-news-radar-v2：AI HOT 聚合 API 会把各 AI 公众号文章
+# 参考 LearnPrompt/ai-news-radar：AI HOT 聚合 API 会把各 AI 公众号文章
 # 转成带标题+摘要+publishedAt 的 mp.weixin.qq.com 链接，已做 AI 相关性
 # 打分（score≥60 才 selected），比直接爬微信稳定得多。
 AIHOT_API_BASE = "https://aihot.virxact.com/api/public/items"
@@ -99,7 +99,7 @@ AIHOT_MAX_AGE_DAYS = 1    # 只收最近 1 天的公众号文章
 
 
 def fetch_aihot_wechat() -> list[dict]:
-    """拉取 AI HOT 聚合的 AI 公众号文章（参考 LearnPrompt/ai-news-radar-v2 方案）。
+    """拉取 AI HOT 聚合的 AI 公众号文章（参考 LearnPrompt/ai-news-radar 方案）。
 
     返回与 search_wechat_via_exa 兼容的 dict 列表：
       {title, url, publishedAt, snippet, source}

@@ -2,7 +2,7 @@
  * radar-watchdog — 雷达外部哨兵（Cloudflare Worker Cron）
  *
  * 2026-11-09 立：GitHub 以「fork 仓库 Actions 用量规模过大」为由整体停掉了
- * ai-news-radar-v2 的 Actions，仓库内的 keeper.yml 因此和业务一起静默 51 小时，
+ * ai-news-radar 的 Actions，仓库内的 keeper.yml 因此和业务一起静默 51 小时，
  * 站点数据冻结在 2026-11-06T23:50Z 无人知晓。教训是：哨兵不能和业务跑在同一条链上。
  *
  * 本 Worker 不在 GitHub 上跑，检查三件事：
@@ -11,15 +11,15 @@
  *   3. 超过阈值就报警（ALERT_WEBHOOK_URL），并尽量自救（GH_PAT 再补一刀 dispatch）
  *
  * 环境变量（wrangler secret put）：
- *   GH_PAT              fine-grained PAT，权限 Actions: write，仓库 ai-news-radar-v2
+ *   GH_PAT              fine-grained PAT，权限 Actions: write，仓库 ai-news-radar
  *   ALERT_WEBHOOK_URL   可选，任意接受 POST {"text": "..."} 的 webhook（企业微信/飞书/Telegram 中转）
  *   CHECK_TOKEN         可选，/check 端点的手动触发口令
  *   SITE_DATA_URL       可选，默认指向下面的 Pages 数据文件
  */
 
 const DEFAULTS = {
-  SITE_DATA_URL: "https://jackliu-teadrinker.github.io/ai-news-radar-v2/data/latest-24h-min.json",
-  REPO: "Jackliu-teadrinker/ai-news-radar-v2",
+  SITE_DATA_URL: "https://jackliu-teadrinker.github.io/ai-news-radar/data/latest-24h-min.json",
+  REPO: "Jackliu-teadrinker/ai-news-radar",
   WORKFLOW: "update-news.yml",
   BRANCH: "master",
 };

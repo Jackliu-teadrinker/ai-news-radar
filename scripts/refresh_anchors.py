@@ -20,7 +20,7 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 ANCHOR_HOUR = 19
 ANCHOR_MIN_SCORE = 70
 FALLBACK_HOURS = 168  # 7天（仅当窗口内 0 条时启用）
-WORKSPACE = r"C:\Users\86571\.openclaw\workspace\ai-news-radar-v2"
+WORKSPACE = r"C:\Users\86571\.openclaw\workspace\ai-news-radar"
 CUSTOM_OPML = os.path.join(WORKSPACE, "feeds", "custom.opml")
 OUTPUT_DIR = os.path.join(WORKSPACE, "data")
 

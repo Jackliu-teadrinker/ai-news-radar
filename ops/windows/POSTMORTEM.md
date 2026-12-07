@@ -4,7 +4,7 @@
 
 ## 一、根因链（五层，缺一层都不会停 52 小时）
 
-1. **平台侧熔断**：仓库是 `LearnPrompt/ai-news-radar-v2` 的 fork，累计 9903 次 workflow run、仓库 5.7 GB。
+1. **平台侧熔断**：仓库是 `LearnPrompt/ai-news-radar` 的 fork，累计 9903 次 workflow run、仓库 5.7 GB。
    GitHub 对 fork 仓库的 Actions 用量有规模限制，触发后**整仓 workflows 停用**，连 `workflow_dispatch` 都返回 422。
 2. **哨兵与业务同链**：`keeper.yml` 每 15 分钟查一次数据年龄、stale 就补 dispatch —— 但它自己就是 workflow，
    Actions 一停，哨兵和业务一起死。**这是整起事故最致命的架构缺陷**。
@@ -19,7 +19,7 @@
 | --- | --- |
 | Pages 双部署链（legacy branch 构建 + workflow 里 `deploy-pages`） | 两条链抢同一个 deployment，`in progress deployment` 直接失败 |
 | cron `*/30` + `*/15` 实测命中率仅 ~30% | 「每 30 分钟更新」实际是「每 1-3 小时更新」 |
-| `refresh_anchors.py` 写死 `C:\Users\...\ai-news-radar-v2` | 云端 Linux runner 上必然指不到，该字段**长期静默为空**，没人发现 |
+| `refresh_anchors.py` 写死 `C:\Users\...\ai-news-radar` | 云端 Linux runner 上必然指不到，该字段**长期静默为空**，没人发现 |
 | 大量失败 run 无人看 | 失败被 normalize 成常态，真事故淹没在噪声里 |
 
 ## 三、现在的防线（对应上面每一条）
@@ -56,7 +56,7 @@
 ### P2（长期卫生）
 
 6. **在健康的非 fork 仓库跑 CI**：`tech-news-radar` 的 Actions 是好的，可以在那里跑
-   「yaml 解析 + python 编译 + 小样本烟测」校验 `ai-news-radar-v2` 的脚本，替代被停用的云端 CI。
+   「yaml 解析 + python 编译 + 小样本烟测」校验 `ai-news-radar` 的脚本，替代被停用的云端 CI。
 7. **GUARD 自适应**：现在一刀切「<50% 拒发」。可改为按分区判定（政策/头条/学术各自阈值），
    减少「一个专区塌方导致整轮不发」的误伤。
 8. **归档冷存**：`live/curated/` 按月打包 zip、`archive.json` 按周留快照，控制本地目录长期体积。
@@ -65,7 +65,7 @@
 
 ```powershell
 # 1. 站点到底停在哪一刻
-(Invoke-RestMethod 'https://jackliu-teadrinker.github.io/ai-news-radar-v2/data/latest-24h-min.json?cb=1').generated_at
+(Invoke-RestMethod 'https://jackliu-teadrinker.github.io/ai-news-radar/data/latest-24h-min.json?cb=1').generated_at
 
 # 2. 本机任务是否还在跑
 Get-ScheduledTask radar-local-refresh | Select State

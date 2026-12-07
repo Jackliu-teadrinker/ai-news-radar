@@ -44,7 +44,7 @@ GATE_AFTER_MIN=${RADAR_GATE_MIN:-90}   # 云端每小时一轮，容忍 90min �
 # 每小时都本地全量跑。改成 3 轮 x 直连/代理 双通道，全失败才判 stale。
 REMOTE_AGE=$("$PY" - <<'PYEOF' 2>/dev/null
 import sys, json, urllib.request, datetime
-URL = "https://jackliu-teadrinker.github.io/ai-news-radar-v2/data/latest-24h-min.json"
+URL = "https://jackliu-teadrinker.github.io/ai-news-radar/data/latest-24h-min.json"
 
 def fetch(proxy):
     handler = urllib.request.ProxyHandler({"http": proxy, "https": proxy} if proxy else {})
