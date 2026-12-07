@@ -53,3 +53,7 @@ __pycache__/
 /data/gn-url-cache.json
 /data/seen_urls.json
 /data/title-zh-cache.json
+
+# 2026-12-07: local venv + pipeline scratch
+.venv-radar/
+data/_enrich_items_anchor.json

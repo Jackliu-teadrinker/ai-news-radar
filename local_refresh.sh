@@ -14,6 +14,9 @@ STALE_AFTER_MIN=45
 
 export HTTPS_PROXY=http://127.0.0.1:7897
 export HTTP_PROXY=http://127.0.0.1:7897
+# 2026-12-07: 计划任务(syswow/无终端)环境默认 GBK，pipeline 打印 emoji 会 UnicodeEncodeError 整轮失败
+export PYTHONIOENCODING=utf-8
+export PYTHONUTF8=1
 
 cd "$REPO_DIR" || exit 1
 
@@ -36,17 +39,34 @@ PY
 # 说明 update-news.yml (radar-auto) 仍在正常刷新，本地直接 no-op，避免本地 commit
 # 晚于 Actions push 落地 -> "! rejected 非 fast-forward" 的莫名终止 (10/12 根因)。
 # 拉不到远端视为 stale (99999)，宁可本地补一刀，不让安全网静默失效。
-GATE_AFTER_MIN=40
-REMOTE_AGE=$(curl -s --max-time 20 "https://jackliu-teadrinker.github.io/ai-news-radar-v2/data/latest-24h-min.json?cb=$(date +%s)" 2>/dev/null | python -c "
-import sys, json
-from datetime import datetime, timezone
-try:
-    d = json.load(sys.stdin)
-    g = datetime.fromisoformat(d['generated_at'].replace('Z', '+00:00'))
-    print(int((datetime.now(timezone.utc) - g).total_seconds() // 60))
-except Exception:
-    print(99999)
-")
+GATE_AFTER_MIN=${RADAR_GATE_MIN:-90}   # 云端每小时一轮，容忍 90min 内的延迟/重排；手动强制接管: RADAR_GATE_MIN=0 bash local_refresh.sh
+# 2026-12-07: 原来单次 curl，计划任务环境里偶发失败直接算 99999 -> 误判 Actions 挂了、
+# 每小时都本地全量跑。改成 3 轮 x 直连/代理 双通道，全失败才判 stale。
+REMOTE_AGE=$("$PY" - <<'PYEOF' 2>/dev/null
+import sys, json, urllib.request, datetime
+URL = "https://jackliu-teadrinker.github.io/ai-news-radar-v2/data/latest-24h-min.json"
+
+def fetch(proxy):
+    handler = urllib.request.ProxyHandler({"http": proxy, "https": proxy} if proxy else {})
+    opener = urllib.request.build_opener(handler)
+    cb = int(datetime.datetime.now().timestamp())
+    req = urllib.request.Request(URL + "?cb=" + str(cb), headers={"User-Agent": "radar-local/1.0"})
+    with opener.open(req, timeout=15) as resp:
+        return json.loads(resp.read())
+
+for _ in range(3):
+    for proxy in (None, "http://127.0.0.1:7897"):
+        try:
+            d = fetch(proxy)
+            g = datetime.datetime.fromisoformat(d["generated_at"].replace("Z", "+00:00"))
+            age = (datetime.datetime.now(datetime.timezone.utc) - g).total_seconds() // 60
+            print(int(age))
+            sys.exit(0)
+        except Exception:
+            continue
+print(99999)
+PYEOF
+)
 log "=== local_refresh start (local_gen=$LAST local_age=${AGE_MIN}min remote_age=${REMOTE_AGE}min) ==="
 if [ "${REMOTE_AGE:-99999}" -lt "$GATE_AFTER_MIN" ]; then
     log "SKIP: Actions healthy (remote data ${REMOTE_AGE}min old < ${GATE_AFTER_MIN}min), local no-op"
