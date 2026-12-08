@@ -1,22 +1,8 @@
 {
-  "generated_at": "2026-12-08T16:36:53.289446+00:00",
+  "generated_at": "2026-12-08T17:03:54.747811+00:00",
   "feeds": [
     {
       "feed": "国内具身智能资讯",
-      "success": true,
-      "items_total": 100,
-      "items_unique": 100,
-      "error": null
-    },
-    {
-      "feed": "国内脑机接口资讯",
-      "success": true,
-      "items_total": 100,
-      "items_unique": 99,
-      "error": null
-    },
-    {
-      "feed": "国外物理AI资讯",
       "success": true,
       "items_total": 100,
       "items_unique": 100,
@@ -30,10 +16,17 @@
       "error": null
     },
     {
-      "feed": "国外机器人资讯",
+      "feed": "国外物理AI资讯",
       "success": true,
-      "items_total": 102,
-      "items_unique": 95,
+      "items_total": 100,
+      "items_unique": 100,
+      "error": null
+    },
+    {
+      "feed": "国内脑机接口资讯",
+      "success": true,
+      "items_total": 100,
+      "items_unique": 99,
       "error": null
     },
     {
@@ -46,8 +39,8 @@
     {
       "feed": "国外人形机器人资讯",
       "success": true,
-      "items_total": 102,
-      "items_unique": 78,
+      "items_total": 101,
+      "items_unique": 97,
       "error": null
     },
     {
@@ -58,10 +51,31 @@
       "error": null
     },
     {
+      "feed": "国外机器人资讯",
+      "success": true,
+      "items_total": 102,
+      "items_unique": 77,
+      "error": null
+    },
+    {
+      "feed": "国内机器人资讯",
+      "success": true,
+      "items_total": 100,
+      "items_unique": 61,
+      "error": null
+    },
+    {
       "feed": "国内物理AI资讯",
       "success": true,
       "items_total": 100,
-      "items_unique": 93,
+      "items_unique": 91,
+      "error": null
+    },
+    {
+      "feed": "GN: 资本事件",
+      "success": true,
+      "items_total": 100,
+      "items_unique": 100,
       "error": null
     },
     {
@@ -74,29 +88,15 @@
     {
       "feed": "GN: 傅利叶资本",
       "success": true,
-      "items_total": 21,
-      "items_unique": 21,
+      "items_total": 20,
+      "items_unique": 20,
       "error": null
     },
     {
-      "feed": "国内机器人资讯",
+      "feed": "GN: Capital Events",
       "success": true,
       "items_total": 100,
-      "items_unique": 58,
-      "error": null
-    },
-    {
-      "feed": "GN: 智元资本",
-      "success": true,
-      "items_total": 54,
-      "items_unique": 54,
-      "error": null
-    },
-    {
-      "feed": "GN: 资本事件",
-      "success": true,
-      "items_total": 100,
-      "items_unique": 97,
+      "items_unique": 98,
       "error": null
     },
     {
@@ -107,10 +107,10 @@
       "error": null
     },
     {
-      "feed": "GN: Capital Events",
+      "feed": "GN: 智元资本",
       "success": true,
-      "items_total": 100,
-      "items_unique": 97,
+      "items_total": 55,
+      "items_unique": 52,
       "error": null
     }
   ],
@@ -122,9 +122,9 @@
       "success": true
     },
     {
-      "site_id": "国内脑机接口资讯",
-      "site_name": "国内脑机接口资讯",
-      "item_count": 99,
+      "site_id": "国内人形机器人资讯",
+      "site_name": "国内人形机器人资讯",
+      "item_count": 94,
       "success": true
     },
     {
@@ -134,15 +134,9 @@
       "success": true
     },
     {
-      "site_id": "国内人形机器人资讯",
-      "site_name": "国内人形机器人资讯",
-      "item_count": 94,
-      "success": true
-    },
-    {
-      "site_id": "国外机器人资讯",
-      "site_name": "国外机器人资讯",
-      "item_count": 95,
+      "site_id": "国内脑机接口资讯",
+      "site_name": "国内脑机接口资讯",
+      "item_count": 99,
       "success": true
     },
     {
@@ -154,7 +148,7 @@
     {
       "site_id": "国外人形机器人资讯",
       "site_name": "国外人形机器人资讯",
-      "item_count": 78,
+      "item_count": 97,
       "success": true
     },
     {
@@ -164,9 +158,27 @@
       "success": true
     },
     {
+      "site_id": "国外机器人资讯",
+      "site_name": "国外机器人资讯",
+      "item_count": 77,
+      "success": true
+    },
+    {
+      "site_id": "国内机器人资讯",
+      "site_name": "国内机器人资讯",
+      "item_count": 61,
+      "success": true
+    },
+    {
       "site_id": "国内物理AI资讯",
       "site_name": "国内物理AI资讯",
-      "item_count": 93,
+      "item_count": 91,
+      "success": true
+    },
+    {
+      "site_id": "GN: 资本事件",
+      "site_name": "GN: 资本事件",
+      "item_count": 100,
       "success": true
     },
     {
@@ -178,25 +190,13 @@
     {
       "site_id": "GN: 傅利叶资本",
       "site_name": "GN: 傅利叶资本",
-      "item_count": 21,
+      "item_count": 20,
       "success": true
     },
     {
-      "site_id": "国内机器人资讯",
-      "site_name": "国内机器人资讯",
-      "item_count": 58,
-      "success": true
-    },
-    {
-      "site_id": "GN: 智元资本",
-      "site_name": "GN: 智元资本",
-      "item_count": 54,
-      "success": true
-    },
-    {
-      "site_id": "GN: 资本事件",
-      "site_name": "GN: 资本事件",
-      "item_count": 97,
+      "site_id": "GN: Capital Events",
+      "site_name": "GN: Capital Events",
+      "item_count": 98,
       "success": true
     },
     {
@@ -206,9 +206,9 @@
       "success": true
     },
     {
-      "site_id": "GN: Capital Events",
-      "site_name": "GN: Capital Events",
-      "item_count": 97,
+      "site_id": "GN: 智元资本",
+      "site_name": "GN: 智元资本",
+      "item_count": 52,
       "success": true
     }
   ],
@@ -224,8 +224,8 @@
     "total_feeds": 16,
     "successful_feeds": 16,
     "failed_feeds": 0,
-    "total_items": 1272,
-    "deduplicated": 101,
+    "total_items": 1276,
+    "deduplicated": 97,
     "noise_filtered": 70,
     "short_filtered": 0
   }
