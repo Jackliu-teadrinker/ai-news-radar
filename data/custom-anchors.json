@@ -1,9 +1,51 @@
 {
-  "generated_at": "2026-12-10T12:49:31.573890+00:00",
+  "generated_at": "2026-12-10T13:21:31.931252+00:00",
   "window_start": "2026-12-10T19:00:00+08:00",
-  "window_end": "2026-12-10T20:49:30.046149+08:00",
-  "total_items": 5,
+  "window_end": "2026-12-10T21:21:30.458334+08:00",
+  "total_items": 6,
   "items": [
+    {
+      "id": "cd446d13c1d93cd9eff1c08cf5b3a23886ee3e83",
+      "title": "CCS Facility Services Deploys Autonomous Cleaning Robots at Alabama Customer Sites - Business Wire",
+      "title_zh": "CCS Facility Services 在阿拉巴马州客户现场部署自主清洁机器人 - 美国商业资讯",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZkFEcDhUUXVMWFNRRWhJaVdjbnF5WmR3NjFKMWNxdFZpXzFmQWlhYnNHUklqcEdUUXFkSFA1dmxYM0s5QTZRTjcxSnZhV3oxdlMteGF3c0F4OHJBd0d2d0JyZUprb3hVUzQ1ZHduV3lxclp5U0hjdTlVSlVKdjd0eUVoODVLLWp0cXMxSVBFZ0RBazdHdWxZMDJRN0huekpYOUlKVk9rM3RTbjdzbXJ5UzFhd2M2UnhJcGFhNEZWOG1WcVM5bzlhb1hvRWpJVERfQnRTT3B3?oc=5",
+      "published_at": "2026-12-10T13:00:00+00:00",
+      "category": "GN: autonomous robot",
+      "gn_label": "robotics",
+      "site_name": "GN: autonomous robot",
+      "source": "GN: autonomous robot",
+      "site_id": "GN: autonomous robot",
+      "description": "",
+      "ai_score": 65.0,
+      "ai_label": "robotics",
+      "relevance": 0.26,
+      "authority": 5,
+      "depth": 0,
+      "timeliness": 24.6,
+      "writing_value": 0,
+      "total_score": 52.2,
+      "_hx": {
+        "topic": 0,
+        "conflict": 0,
+        "data": 0,
+        "pr_pen": 0,
+        "rel": 26.0,
+        "auth": 5,
+        "tim": 24.64271883573797,
+        "writing": 0,
+        "depth": 0,
+        "secjunk": 0,
+        "junk": 0,
+        "dup_pen": 3.4,
+        "dup_of": false
+      },
+      "hx_topic": 0,
+      "hx_conflict": 0,
+      "hx_data": 0,
+      "hx_pr_penalty": 0,
+      "hx_secjunk_penalty": 0,
+      "hx_dup_penalty": -3.4
+    },
     {
       "id": "d68bce8d55038fdb16c5d85f52dea812de75671a",
       "title": "Humanoid robots have achieved a surgical first — what comes next?",
@@ -65,7 +107,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 41.9,
+      "total_score": 41.5,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -78,7 +120,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 2.1,
+        "dup_pen": 2.5,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -86,7 +128,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -2.1
+      "hx_dup_penalty": -2.5
     },
     {
       "id": "d98925ee6dfd966b0828f216fbb336c0d0e7a300",
@@ -107,7 +149,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 41.7,
+      "total_score": 40.9,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -120,7 +162,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 2.3,
+        "dup_pen": 3.1,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -128,7 +170,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -2.3
+      "hx_dup_penalty": -3.1
     },
     {
       "id": "c1c95d71c14b432fcfc7661d039da3bc8bfd56bc",
@@ -149,7 +191,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 39.1,
+      "total_score": 38.7,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -162,7 +204,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 2.9,
+        "dup_pen": 3.3,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -170,7 +212,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -2.9
+      "hx_dup_penalty": -3.3
     },
     {
       "id": "2ba7c6d29abc60e7e8c987ae3aeedc2833c5abe5",
@@ -191,7 +233,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 39.0,
+      "total_score": 37.7,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -204,7 +246,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 3.0,
+        "dup_pen": 4.3,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -212,7 +254,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -3.0
+      "hx_dup_penalty": -4.3
     }
   ],
   "fallback_used": false
