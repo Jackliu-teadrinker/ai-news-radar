@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:54:55.952542+00:00",
+  "generated_at": "2026-12-12T07:29:40.408504+00:00",
   "total_items": 30,
   "items": [
     {
@@ -50,7 +50,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-10T18:57:20+00:00",
       "updated_at": "2026-12-10T18:57:20Z",
-      "title_zh": "CanonMimic：用于对看不见的类人物体进行零射击运动跟踪的规范接口",
+      "title_zh": "CanonMimic：对看不见的人形机器人进行零射击运动跟踪的规范接口",
       "relevance": 0.32,
       "description": "Whole-body motion tracking serves as a core foundation for humanoid motor skills and control. Yet as humanoid hardware diversifies rapidly, existing trackers still require per-robot training, motivating a single policy that generalizes across morphologies and transfers zero-shot to unseen humanoids. Prior cross-embodiment methods train one conditioned policy on real or generated bodies to absorb all variation across robots. However, humanoids differ not only in the physical properties that govern motion, but also in arbitrary interface conventions such as action scaling, reference frames, and default poses. When left unaligned, these conventions become entangled with real dynamics, impeding zero-shot transfer to unseen humanoids. We present CanonMimic, which maps observations, actions, and body descriptions into a canonical interface where every quantity carries a consistent physical meaning across humanoids, isolating genuine physical differences. Built on this canonical interface, we combine procedural body generation across physical properties and joint layouts with a morphology-conditioned policy trained through a differentiable world model. On 16 unseen humanoids, CanonMimic reaches 94.4% zero-shot tracking success, compared with 69.9% for a morphology-conditioned baseline trained on the same bodies.",
       "authority": 10,
@@ -791,7 +791,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-10T18:59:32+00:00",
       "updated_at": "2026-12-10T18:59:32Z",
-      "title_zh": "生成动作合成：从运动学演示推断机器人动作",
+      "title_zh": "生成动作综合：从运动学演示推断机器人动作",
       "relevance": 0.26,
       "description": "For dexterous hands, kinematic demonstrations from motion-capture gloves and DexUMI-style exoskeletons are easier and faster to collect than demonstrations collected via robot teleoperation, but they record only observed hand motion, not the corresponding joint commands. This missing information is crucial during contact, when applying forces to objects or the environment requires joint commands to differ from the hand's observed configuration. Robot teleoperation data directly capture this missing information through the residual between commanded joint targets and observed hand states. In this work, we propose Generative Action Synthesis (GAS), which trains a conditional generative model of these residuals from robot teleoperation data and uses it to synthesize action labels for kinematic-only demonstrations. For each frame, the model uses past and future visual observations together with observed joint states to sample plausible command residuals for relabeling kinematic-only demonstrations. GAS synthesizes useful actions zero-shot across diverse manipulation tasks beyond its training distribution, including mug grasping, towel folding, cap twisting, test tube insertion, USB unplugging, and Rubik's-cube manipulation. With these synthesized actions, we train policies for mug grasping, test tube insertion, cap twisting, and towel folding that achieve high success rates and outperform both naive state-as-action baselines and constant heuristic offsets. These results suggest that robot data can provide supervision for converting action-free kinematic demonstrations into useful training data for robot policies. More videos are available at https://generative-action-synthesis.github.io",
       "authority": 10,
