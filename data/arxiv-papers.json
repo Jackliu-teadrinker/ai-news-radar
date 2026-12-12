@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:10:19.724248+00:00",
+  "generated_at": "2026-12-12T14:40:28.371829+00:00",
   "total_items": 30,
   "items": [
     {
@@ -50,7 +50,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-10T18:57:20+00:00",
       "updated_at": "2026-12-10T18:57:20Z",
-      "title_zh": "CanonMimic：用于对看不见的类人物体进行零射击运动跟踪的规范接口",
+      "title_zh": "CanonMimic：对看不见的人形机器人进行零射击运动跟踪的规范接口",
       "relevance": 0.32,
       "description": "Whole-body motion tracking serves as a core foundation for humanoid motor skills and control. Yet as humanoid hardware diversifies rapidly, existing trackers still require per-robot training, motivating a single policy that generalizes across morphologies and transfers zero-shot to unseen humanoids. Prior cross-embodiment methods train one conditioned policy on real or generated bodies to absorb all variation across robots. However, humanoids differ not only in the physical properties that govern motion, but also in arbitrary interface conventions such as action scaling, reference frames, and default poses. When left unaligned, these conventions become entangled with real dynamics, impeding zero-shot transfer to unseen humanoids. We present CanonMimic, which maps observations, actions, and body descriptions into a canonical interface where every quantity carries a consistent physical meaning across humanoids, isolating genuine physical differences. Built on this canonical interface, we combine procedural body generation across physical properties and joint layouts with a morphology-conditioned policy trained through a differentiable world model. On 16 unseen humanoids, CanonMimic reaches 94.4% zero-shot tracking success, compared with 69.9% for a morphology-conditioned baseline trained on the same bodies.",
       "authority": 10,
@@ -869,7 +869,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-10T15:35:20+00:00",
       "updated_at": "2026-12-10T15:35:20Z",
-      "title_zh": "奇迹：体现转变下无动作演示的机器人模仿基准",
+      "title_zh": "奇迹：体现转变下无行动演示的机器人模仿基准",
       "relevance": 0.26,
       "description": "Imitation from observation allows a robot to learn from demonstrations without expert actions or task rewards, even when recorded with a different body. Existing evaluations offer limited insight into such embodiment shift: learning in the same embodiment does not test it, while severe transfer can leave the tested methods near the performance floor. We introduce MIRACLE, an imitation-from-observation benchmark that shares actionless demonstrations across target embodiments with different control interfaces, and spans tasks with different interaction requirements and graded initial-state shifts. Across task-embodiment pairs, how well an evaluated method performs depends on the task and body, and a result on one pair offers limited guidance for another. Nominal scores also become less informative as initial states deviate from the demonstrations. MIRACLE-Real deploys policies trained in a calibrated point-mass simulation zero-shot on a Franka arm. Across 600 physical trials, simulated performance transfers to contact-free reaching but becomes less reliable for object interaction, with checkpoints scoring 1.00 in simulation achieving physical scores from 0.00 to 0.70. Replaying measured resets and actions in simulation points to mismatched object orientation and contact as potential causes. MIRACLE thus provides a testbed for developing imitation-from-observation methods whose performance persists across tasks, bodies, initial states, and hardware.",
       "authority": 10,
