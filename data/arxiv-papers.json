@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:30:03.696307+00:00",
+  "generated_at": "2026-12-12T10:54:20.865585+00:00",
   "total_items": 30,
   "items": [
     {
@@ -791,7 +791,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-10T18:59:32+00:00",
       "updated_at": "2026-12-10T18:59:32Z",
-      "title_zh": "生成动作合成：从运动学演示推断机器人动作",
+      "title_zh": "生成动作综合：从运动学演示推断机器人动作",
       "relevance": 0.26,
       "description": "For dexterous hands, kinematic demonstrations from motion-capture gloves and DexUMI-style exoskeletons are easier and faster to collect than demonstrations collected via robot teleoperation, but they record only observed hand motion, not the corresponding joint commands. This missing information is crucial during contact, when applying forces to objects or the environment requires joint commands to differ from the hand's observed configuration. Robot teleoperation data directly capture this missing information through the residual between commanded joint targets and observed hand states. In this work, we propose Generative Action Synthesis (GAS), which trains a conditional generative model of these residuals from robot teleoperation data and uses it to synthesize action labels for kinematic-only demonstrations. For each frame, the model uses past and future visual observations together with observed joint states to sample plausible command residuals for relabeling kinematic-only demonstrations. GAS synthesizes useful actions zero-shot across diverse manipulation tasks beyond its training distribution, including mug grasping, towel folding, cap twisting, test tube insertion, USB unplugging, and Rubik's-cube manipulation. With these synthesized actions, we train policies for mug grasping, test tube insertion, cap twisting, and towel folding that achieve high success rates and outperform both naive state-as-action baselines and constant heuristic offsets. These results suggest that robot data can provide supervision for converting action-free kinematic demonstrations into useful training data for robot policies. More videos are available at https://generative-action-synthesis.github.io",
       "authority": 10,
@@ -869,7 +869,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-10T15:35:20+00:00",
       "updated_at": "2026-12-10T15:35:20Z",
-      "title_zh": "奇迹：体现转变下无行动演示的机器人模仿基准",
+      "title_zh": "奇迹：体现转变下无动作演示的机器人模仿基准",
       "relevance": 0.26,
       "description": "Imitation from observation allows a robot to learn from demonstrations without expert actions or task rewards, even when recorded with a different body. Existing evaluations offer limited insight into such embodiment shift: learning in the same embodiment does not test it, while severe transfer can leave the tested methods near the performance floor. We introduce MIRACLE, an imitation-from-observation benchmark that shares actionless demonstrations across target embodiments with different control interfaces, and spans tasks with different interaction requirements and graded initial-state shifts. Across task-embodiment pairs, how well an evaluated method performs depends on the task and body, and a result on one pair offers limited guidance for another. Nominal scores also become less informative as initial states deviate from the demonstrations. MIRACLE-Real deploys policies trained in a calibrated point-mass simulation zero-shot on a Franka arm. Across 600 physical trials, simulated performance transfers to contact-free reaching but becomes less reliable for object interaction, with checkpoints scoring 1.00 in simulation achieving physical scores from 0.00 to 0.70. Replaying measured resets and actions in simulation points to mismatched object orientation and contact as potential causes. MIRACLE thus provides a testbed for developing imitation-from-observation methods whose performance persists across tasks, bodies, initial states, and hardware.",
       "authority": 10,
