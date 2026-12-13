@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T20:35:47.053726+00:00",
+  "generated_at": "2026-12-13T21:05:24.773014+00:00",
   "window_start": "2026-12-13T19:00:00+08:00",
-  "window_end": "2026-12-14T04:35:46.758482+08:00",
-  "total_items": 7,
+  "window_end": "2026-12-14T05:05:24.299669+08:00",
+  "total_items": 8,
   "items": [
     {
       "id": "d068d915f5986952842b5530682699c750fff2eb",
@@ -21,9 +21,9 @@
       "relevance": 0.26,
       "authority": 5,
       "depth": 8,
-      "timeliness": 21.8,
+      "timeliness": 21.3,
       "writing_value": 5,
-      "total_score": 72.4,
+      "total_score": 71.9,
       "_hx": {
         "topic": 10,
         "conflict": 0,
@@ -31,7 +31,7 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 21.839794371326764,
+        "tim": 21.34603541513284,
         "writing": 5,
         "depth": 8,
         "secjunk": 0,
@@ -63,9 +63,9 @@
       "relevance": 0.26,
       "authority": 5,
       "depth": 8,
-      "timeliness": 20.7,
+      "timeliness": 20.2,
       "writing_value": 5,
-      "total_score": 69.7,
+      "total_score": 69.2,
       "_hx": {
         "topic": 5,
         "conflict": 5,
@@ -73,7 +73,7 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 20.738127704660098,
+        "tim": 20.244368748466172,
         "writing": 5,
         "depth": 8,
         "secjunk": 0,
@@ -87,6 +87,48 @@
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
       "hx_dup_penalty": -0.0
+    },
+    {
+      "id": "2c8fb765c8fd574858bdd61eb034d72988b07d01",
+      "title": "How Hotels and Casinos Can Build the Technology Infrastructure to Scale Autonomous Robotics - Hotel Technology News",
+      "title_zh": "酒店和赌场如何构建技术基础设施来扩展自主机器人 - 酒店技术新闻",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZGZPS25vOXJ6dTBnazFpcU80aDBiU3ZKVjdKTjlSU0g3ckRWSGJ6VmtQQmhqRFFUeTRTSU1QSzZ0c2tQbENsTktxTE1hUjRCVENmNnozRWFWS1I1bVBMeXFIaEtHQWl4M3ZMWEI5SXVrb25uaWIzU3UteFpPbmdZSFhqYl9GdUhHa0diQTA3RWFOYlp6SGtaXzQ3Y21YNERwdzB0aDNhTjkzdVRDUDNqSWFZX1BYOWxRSTZKUGZ0NlVfTmg5R1dSdVk5MFE?oc=5",
+      "published_at": "2026-12-13T13:57:56+00:00",
+      "category": "GN: autonomous robot",
+      "gn_label": "robotics",
+      "site_name": "GN: autonomous robot",
+      "source": "GN: autonomous robot",
+      "site_id": "GN: autonomous robot",
+      "description": "Deploying a single robot in a hotel lobby is a visible achievement, but getting an entire fleet to operate reliably acro",
+      "ai_score": 65.0,
+      "ai_label": "robotics",
+      "relevance": 0.26,
+      "authority": 5,
+      "depth": 8,
+      "timeliness": 17.9,
+      "writing_value": 5,
+      "total_score": 59.0,
+      "_hx": {
+        "topic": 0,
+        "conflict": 0,
+        "data": 0,
+        "pr_pen": 0,
+        "rel": 26.0,
+        "auth": 5,
+        "tim": 17.876590970688397,
+        "writing": 5,
+        "depth": 8,
+        "secjunk": 0,
+        "junk": 0,
+        "dup_pen": 2.9,
+        "dup_of": false
+      },
+      "hx_topic": 0,
+      "hx_conflict": 0,
+      "hx_data": 0,
+      "hx_pr_penalty": 0,
+      "hx_secjunk_penalty": 0,
+      "hx_dup_penalty": -2.9
     },
     {
       "id": "d68bce8d55038fdb16c5d85f52dea812de75671a",
@@ -147,9 +189,9 @@
       "relevance": 0.26,
       "authority": 5,
       "depth": 0,
-      "timeliness": 20.9,
+      "timeliness": 20.4,
       "writing_value": 0,
-      "total_score": 47.6,
+      "total_score": 45.9,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -157,12 +199,12 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 20.876183260215655,
+        "tim": 20.38242430402173,
         "writing": 0,
         "depth": 0,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 4.3,
+        "dup_pen": 5.5,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -170,7 +212,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -4.3
+      "hx_dup_penalty": -5.5
     },
     {
       "id": "d98925ee6dfd966b0828f216fbb336c0d0e7a300",
@@ -233,7 +275,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 40.5,
+      "total_score": 39.9,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -246,7 +288,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 3.5,
+        "dup_pen": 4.1,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -254,7 +296,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -3.5
+      "hx_dup_penalty": -4.1
     },
     {
       "id": "a7dd082476f3fe933b7c4a951fd10800abd5fc26",
@@ -275,7 +317,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 39.8,
+      "total_score": 39.7,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -288,7 +330,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 2.2,
+        "dup_pen": 2.3,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -296,7 +338,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -2.2
+      "hx_dup_penalty": -2.3
     }
   ],
   "fallback_used": false
