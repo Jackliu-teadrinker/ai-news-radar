@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T23:35:42.380246+00:00",
+  "generated_at": "2026-12-14T00:05:47.570579+00:00",
   "window_start": "2026-12-13T19:00:00+08:00",
-  "window_end": "2026-12-14T07:35:39.889208+08:00",
-  "total_items": 7,
+  "window_end": "2026-12-14T08:05:46.829952+08:00",
+  "total_items": 8,
   "items": [
     {
       "id": "d068d915f5986952842b5530682699c750fff2eb",
@@ -21,9 +21,9 @@
       "relevance": 0.26,
       "authority": 5,
       "depth": 8,
-      "timeliness": 18.8,
+      "timeliness": 18.3,
       "writing_value": 5,
-      "total_score": 69.4,
+      "total_score": 68.9,
       "_hx": {
         "topic": 10,
         "conflict": 0,
@@ -31,7 +31,7 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 18.841685266627206,
+        "tim": 18.33985920475589,
         "writing": 5,
         "depth": 8,
         "secjunk": 0,
@@ -63,9 +63,9 @@
       "relevance": 0.26,
       "authority": 5,
       "depth": 8,
-      "timeliness": 17.7,
+      "timeliness": 17.2,
       "writing_value": 5,
-      "total_score": 66.7,
+      "total_score": 66.2,
       "_hx": {
         "topic": 5,
         "conflict": 5,
@@ -73,7 +73,7 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 17.74001859996054,
+        "tim": 17.238192538089223,
         "writing": 5,
         "depth": 8,
         "secjunk": 0,
@@ -87,6 +87,48 @@
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
       "hx_dup_penalty": -0.0
+    },
+    {
+      "id": "2c8fb765c8fd574858bdd61eb034d72988b07d01",
+      "title": "How Hotels and Casinos Can Build the Technology Infrastructure to Scale Autonomous Robotics - Hotel Technology News",
+      "title_zh": "酒店和赌场如何构建技术基础设施来扩展自主机器人 - 酒店技术新闻",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZGZPS25vOXJ6dTBnazFpcU80aDBiU3ZKVjdKTjlSU0g3ckRWSGJ6VmtQQmhqRFFUeTRTSU1QSzZ0c2tQbENsTktxTE1hUjRCVENmNnozRWFWS1I1bVBMeXFIaEtHQWl4M3ZMWEI5SXVrb25uaWIzU3UteFpPbmdZSFhqYl9GdUhHa0diQTA3RWFOYlp6SGtaXzQ3Y21YNERwdzB0aDNhTjkzdVRDUDNqSWFZX1BYOWxRSTZKUGZ0NlVfTmg5R1dSdVk5MFE?oc=5",
+      "published_at": "2026-12-13T13:57:56+00:00",
+      "category": "GN: autonomous robot",
+      "gn_label": "robotics",
+      "site_name": "GN: autonomous robot",
+      "source": "GN: autonomous robot",
+      "site_id": "GN: autonomous robot",
+      "description": "Deploying a single robot in a hotel lobby is a visible achievement, but getting an entire fleet to operate reliably acro",
+      "ai_score": 65.0,
+      "ai_label": "robotics",
+      "relevance": 0.26,
+      "authority": 5,
+      "depth": 8,
+      "timeliness": 14.9,
+      "writing_value": 5,
+      "total_score": 56.0,
+      "_hx": {
+        "topic": 0,
+        "conflict": 0,
+        "data": 0,
+        "pr_pen": 0,
+        "rel": 26.0,
+        "auth": 5,
+        "tim": 14.870414760311444,
+        "writing": 5,
+        "depth": 8,
+        "secjunk": 0,
+        "junk": 0,
+        "dup_pen": 2.9,
+        "dup_of": false
+      },
+      "hx_topic": 0,
+      "hx_conflict": 0,
+      "hx_data": 0,
+      "hx_pr_penalty": 0,
+      "hx_secjunk_penalty": 0,
+      "hx_dup_penalty": -2.9
     },
     {
       "id": "d68bce8d55038fdb16c5d85f52dea812de75671a",
@@ -147,9 +189,9 @@
       "relevance": 0.26,
       "authority": 5,
       "depth": 0,
-      "timeliness": 20.3,
+      "timeliness": 19.8,
       "writing_value": 0,
-      "total_score": 47.0,
+      "total_score": 45.3,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -157,12 +199,12 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 20.290296377738315,
+        "tim": 19.788470315867002,
         "writing": 0,
         "depth": 0,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 4.3,
+        "dup_pen": 5.5,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -170,7 +212,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -4.3
+      "hx_dup_penalty": -5.5
     },
     {
       "id": "d98925ee6dfd966b0828f216fbb336c0d0e7a300",
@@ -217,7 +259,7 @@
     {
       "id": "c314295fdc3a2176efdb2eee302895665937d954",
       "title": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
-      "title_zh": "突破性的“超透镜”技术可以改变医学和你的手机",
+      "title_zh": "突破性的“元透镜”技术可以改变医学和你的手机",
       "url": "https://www.nature.com/articles/d41586-026-03962-8",
       "published_at": null,
       "category": "Nature",
@@ -233,7 +275,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 40.5,
+      "total_score": 39.9,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -246,7 +288,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 3.5,
+        "dup_pen": 4.1,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -254,7 +296,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -3.5
+      "hx_dup_penalty": -4.1
     },
     {
       "id": "a7dd082476f3fe933b7c4a951fd10800abd5fc26",
@@ -275,7 +317,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 39.8,
+      "total_score": 39.7,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -288,7 +330,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 2.2,
+        "dup_pen": 2.3,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -296,7 +338,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -2.2
+      "hx_dup_penalty": -2.3
     }
   ],
   "fallback_used": false
