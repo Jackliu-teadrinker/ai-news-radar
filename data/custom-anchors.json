@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T01:06:11.221244+00:00",
+  "generated_at": "2026-12-14T01:36:07.696105+00:00",
   "window_start": "2026-12-13T19:00:00+08:00",
-  "window_end": "2026-12-14T09:06:10.634538+08:00",
-  "total_items": 8,
+  "window_end": "2026-12-14T09:36:06.868761+08:00",
+  "total_items": 9,
   "items": [
     {
       "id": "d068d915f5986952842b5530682699c750fff2eb",
@@ -21,9 +21,9 @@
       "relevance": 0.26,
       "authority": 5,
       "depth": 8,
-      "timeliness": 17.3,
+      "timeliness": 16.8,
       "writing_value": 5,
-      "total_score": 67.9,
+      "total_score": 67.4,
       "_hx": {
         "topic": 10,
         "conflict": 0,
@@ -31,7 +31,7 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 17.333551941249105,
+        "tim": 16.83408245874776,
         "writing": 5,
         "depth": 8,
         "secjunk": 0,
@@ -63,9 +63,9 @@
       "relevance": 0.26,
       "authority": 5,
       "depth": 8,
-      "timeliness": 16.2,
+      "timeliness": 15.7,
       "writing_value": 5,
-      "total_score": 65.2,
+      "total_score": 64.7,
       "_hx": {
         "topic": 5,
         "conflict": 5,
@@ -73,7 +73,7 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 16.23188527458244,
+        "tim": 15.732415792081092,
         "writing": 5,
         "depth": 8,
         "secjunk": 0,
@@ -105,9 +105,9 @@
       "relevance": 0.26,
       "authority": 5,
       "depth": 8,
-      "timeliness": 24.2,
+      "timeliness": 23.7,
       "writing_value": 5,
-      "total_score": 64.3,
+      "total_score": 63.8,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -115,7 +115,7 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 24.236885274582438,
+        "tim": 23.73741579208109,
         "writing": 5,
         "depth": 8,
         "secjunk": 0,
@@ -129,6 +129,48 @@
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
       "hx_dup_penalty": -3.9
+    },
+    {
+      "id": "2c8fb765c8fd574858bdd61eb034d72988b07d01",
+      "title": "How Hotels and Casinos Can Build the Technology Infrastructure to Scale Autonomous Robotics - Hotel Technology News",
+      "title_zh": "酒店和赌场如何构建技术基础设施来扩展自主机器人 - 酒店技术新闻",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZGZPS25vOXJ6dTBnazFpcU80aDBiU3ZKVjdKTjlSU0g3ckRWSGJ6VmtQQmhqRFFUeTRTSU1QSzZ0c2tQbENsTktxTE1hUjRCVENmNnozRWFWS1I1bVBMeXFIaEtHQWl4M3ZMWEI5SXVrb25uaWIzU3UteFpPbmdZSFhqYl9GdUhHa0diQTA3RWFOYlp6SGtaXzQ3Y21YNERwdzB0aDNhTjkzdVRDUDNqSWFZX1BYOWxRSTZKUGZ0NlVfTmg5R1dSdVk5MFE?oc=5",
+      "published_at": "2026-12-13T13:57:56+00:00",
+      "category": "GN: autonomous robot",
+      "gn_label": "robotics",
+      "site_name": "GN: autonomous robot",
+      "source": "GN: autonomous robot",
+      "site_id": "GN: autonomous robot",
+      "description": "Deploying a single robot in a hotel lobby is a visible achievement, but getting an entire fleet to operate reliably acro",
+      "ai_score": 65.0,
+      "ai_label": "robotics",
+      "relevance": 0.26,
+      "authority": 5,
+      "depth": 8,
+      "timeliness": 13.4,
+      "writing_value": 5,
+      "total_score": 54.1,
+      "_hx": {
+        "topic": 0,
+        "conflict": 0,
+        "data": 0,
+        "pr_pen": 0,
+        "rel": 26.0,
+        "auth": 5,
+        "tim": 13.364638014303313,
+        "writing": 5,
+        "depth": 8,
+        "secjunk": 0,
+        "junk": 0,
+        "dup_pen": 3.3,
+        "dup_of": false
+      },
+      "hx_topic": 0,
+      "hx_conflict": 0,
+      "hx_data": 0,
+      "hx_pr_penalty": 0,
+      "hx_secjunk_penalty": 0,
+      "hx_dup_penalty": -3.3
     },
     {
       "id": "d68bce8d55038fdb16c5d85f52dea812de75671a",
@@ -189,9 +231,9 @@
       "relevance": 0.26,
       "authority": 5,
       "depth": 0,
-      "timeliness": 18.8,
+      "timeliness": 18.3,
       "writing_value": 0,
-      "total_score": 45.3,
+      "total_score": 43.8,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -199,12 +241,12 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 18.782163052360218,
+        "tim": 18.282693569858868,
         "writing": 0,
         "depth": 0,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 4.5,
+        "dup_pen": 5.5,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -212,7 +254,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -4.5
+      "hx_dup_penalty": -5.5
     },
     {
       "id": "d98925ee6dfd966b0828f216fbb336c0d0e7a300",
@@ -275,7 +317,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 40.5,
+      "total_score": 39.9,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -288,7 +330,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 3.5,
+        "dup_pen": 4.1,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -296,7 +338,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -3.5
+      "hx_dup_penalty": -4.1
     },
     {
       "id": "a7dd082476f3fe933b7c4a951fd10800abd5fc26",
@@ -317,7 +359,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 5,
-      "total_score": 39.8,
+      "total_score": 39.7,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -330,7 +372,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 2.2,
+        "dup_pen": 2.3,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -338,7 +380,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -2.2
+      "hx_dup_penalty": -2.3
     }
   ],
   "fallback_used": false
