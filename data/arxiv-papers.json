@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:57:38.877633+00:00",
+  "generated_at": "2026-12-14T11:27:48.727281+00:00",
   "total_items": 30,
   "items": [
     {
@@ -11,7 +11,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-11T18:17:39+00:00",
       "updated_at": "2026-12-11T18:17:39Z",
-      "title_zh": "PINE：在物理约束下从搭配点学习人形状态估计",
+      "title_zh": "PINE：从物理约束下的搭配点学习人形状态估计",
       "relevance": 0.32,
       "description": "Estimating a humanoid robot's orientation, velocity, and position from proprioceptive measurements remains challenging due to accumulated inertial errors and changing contact conditions. Existing learning-based estimators generally require recorded motion data for training, even without ground-truth state supervision. To eliminate this dependency, we propose PINE (Physics-Informed Neural Estimation), a humanoid state estimation framework trained from physical constraints without motion trajectories. PINE generates independent collocation points from a robot model and learns state corrections by enforcing IMU kinematic consistency and physical contact constraints. During inference, PINE combines analytical IMU propagation with learned corrections to recursively estimate the robot's orientation, velocity, and position using only IMU and joint sensor measurements. On 26 real-world Unitree G1 recordings, PINE achieves a mean absolute trajectory error of 1.09 m and a rotation error of 3.6$^\\circ$, reducing trajectory error by 49\\% compared with the best-performing prior method. On three unseen simulation tasks, PINE achieves mean position and velocity errors of 0.083 m and 0.056 m/s, respectively, outperforming the evaluated baselines on both metrics. These results show that physics-informed learning can achieve accurate humanoid state estimation across diverse motions without recorded motion trajectories.",
       "authority": 10,
@@ -557,7 +557,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-11T18:59:17+00:00",
       "updated_at": "2026-12-11T18:59:17Z",
-      "title_zh": "视觉思维行动模型：为可推广的机器人操作奠定视频基础模型",
+      "title_zh": "视觉思维行动模型：通用机器人操作的基础视频基础模型",
       "relevance": 0.26,
       "description": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.",
       "authority": 10,
