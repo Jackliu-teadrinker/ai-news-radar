@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:40:27.618733+00:00",
+  "generated_at": "2026-12-15T05:15:30.645145+00:00",
   "total_items": 30,
   "items": [
     {
@@ -635,7 +635,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-13T02:18:01+00:00",
       "updated_at": "2026-12-13T02:18:01Z",
-      "title_zh": "REACH：通过可达性估计实现可靠的机器人策略学习的信任加权传感器融合",
+      "title_zh": "REACH：通过可达性估计实现可信加权传感器融合，实现稳健的机器人策略学习",
       "relevance": 0.26,
       "description": "Learning robot policies from offline datasets increasingly relies on multimodal observations such as multiple RGB cameras and depth sensors. While multimodal sensing has the potential to improve robustness, existing fusion mechanisms often become overly dependent on particular modalities or structurally privileged components, leading to brittle behavior when sensors become unavailable or corrupted at deployment. We present \\emph{REACH}, a representation-learning framework for multimodal offline robot learning that estimates sensor trust through goal-conditioned reachability. REACH learns modality-specific latent representations using reachability and dynamics objectives, and performs deployment-time fusion by weighting each candidate latent according to its estimated dynamic consistency with previously observed trajectories. Experiments on multimodal robotic manipulation tasks demonstrate that REACH matches or exceeds baselines under nominal sensing conditions while providing substantially improved robustness to missing and corrupted sensor observations. To facilitate future research, we also release a benchmark and baseline implementations for evaluating multimodal sensor fusion in offline robot learning.",
       "authority": 10,
