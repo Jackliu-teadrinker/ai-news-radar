@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:14:21.334511+00:00",
+  "generated_at": "2026-12-15T23:45:48.298384+00:00",
   "total_items": 30,
   "items": [
     {
@@ -206,7 +206,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-14T18:59:19+00:00",
       "updated_at": "2026-12-14T18:59:19Z",
-      "title_zh": "不要重新训练，重新构建：运动重新锚定作为冻结 VLA 空间概括的几何接口",
+      "title_zh": "不要重新训练，重新构建：运动学重新锚定作为冻结 VLA 空间概括的几何接口",
       "relevance": 0.26,
       "description": "Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how. VLAs fine-tuned from a few demonstrations fail when an object is moved from its demonstrated position, yet current interfaces carry no coordinate frame, require training the low-level policy, or take the skill away from it. We propose a geometric interface. Once per episode, System 2 sends the identities of the grasped object and the placement target and their offsets from the demonstrated positions. System 1 is the frozen VLA inside a test-time kinematic re-anchoring wrapper that maps the policy's state and images into the training frame, maps its actions back through the robot's kinematics, and hands the anchor from the object to the target as transport progresses. The interface is training-free and model-agnostic; with real images it adds under 1% to per-step latency. On LIBERO-PRO's pure position shifts of 7-28 cm, the state-reading pi0.5 rises from 335 to 713 of 750 scenes (95%) when a consistent view is synthesized from one fixed camera with true masks and offsets, and to 706 with deployable perception and no large language model (LLM). Under the official LIBERO-PRO position protocol, which swaps objects, true offsets raise the same policy from 269 to at least 1151 of 2000 episodes with simulator-rendered training-frame views, and a state-free pi0.5 from 692 to 1133 with real images; on a simulated 5-DoF arm, with such views, they raise a single-position SmolVLA from 26 to 235 of 256. Offset errors of 5 mm caused no measurable loss. On an agentic harness's scenes, a two-call harness on the interface solves 10 of a step-by-step planner's 17 at a twentieth of its LLM cost. Geometric messages are a training-free first tier for frozen VLAs, to try before step-by-step planning.",
       "authority": 10,
@@ -596,7 +596,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-14T15:27:20+00:00",
       "updated_at": "2026-12-14T15:27:20Z",
-      "title_zh": "PIVOT：具有全球意图的局部适应，用于人类感知的视觉语言导航",
+      "title_zh": "PIVOT：具有全球意图的局部适应，用于人类感知视觉语言导航",
       "relevance": 0.26,
       "description": "Vision-language navigation in dynamic social environments requires robots to adapt local execution to human interactions while preserving the original navigation intent. Existing advances in multimodal understanding and human-aware navigation improve responses to humans, yet the connection between local adaptation and continued task execution remains underexplored. We present PIVOT, an intent-preserving framework organized around Preserve, Foresee, Intervene, and Reconnect. PIVOT anticipates outcomes across alternative executions toward the same goal to guide local intervention. Goal-preserving reconnection then aligns the resulting state with the ongoing task, enabling continued navigation after local adaptation. Extensive experiments on HA-VLNCE demonstrate PIVOT's state-of-the-art performance in improving navigation success and reducing collisions.",
       "authority": 10,
