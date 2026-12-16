@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:24:56.513805+00:00",
+  "generated_at": "2026-12-16T01:55:10.475440+00:00",
   "total_items": 30,
   "items": [
     {
@@ -596,7 +596,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-14T15:27:20+00:00",
       "updated_at": "2026-12-14T15:27:20Z",
-      "title_zh": "PIVOT：具有全球意图的局部适应，用于人类感知视觉语言导航",
+      "title_zh": "PIVOT：具有全球意图的局部适应，用于人类感知的视觉语言导航",
       "relevance": 0.26,
       "description": "Vision-language navigation in dynamic social environments requires robots to adapt local execution to human interactions while preserving the original navigation intent. Existing advances in multimodal understanding and human-aware navigation improve responses to humans, yet the connection between local adaptation and continued task execution remains underexplored. We present PIVOT, an intent-preserving framework organized around Preserve, Foresee, Intervene, and Reconnect. PIVOT anticipates outcomes across alternative executions toward the same goal to guide local intervention. Goal-preserving reconnection then aligns the resulting state with the ongoing task, enabling continued navigation after local adaptation. Extensive experiments on HA-VLNCE demonstrate PIVOT's state-of-the-art performance in improving navigation success and reducing collisions.",
       "authority": 10,
@@ -1025,7 +1025,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-14T17:47:32+00:00",
       "updated_at": "2026-12-14T17:47:32Z",
-      "title_zh": "受 KKT 启发的驾驶规划师平衡安全与进步的学习",
+      "title_zh": "受 KKT 启发的驾驶规划者平衡安全与进步的学习",
       "relevance": 0.14,
       "description": "End-to-end driving planners predominantly rely on imitation learning, which implicitly entangles safety, progress, and other driving objectives within expert trajectories. Motivated by the distinct roles of safety constraints and progress optimization, we propose an asymmetric learning framework that combines explicit physical safety supervision with imitation learning. Inspired by the first-order structure of constrained optimization, we establish gradient-oriented design principles for safety penalties (boundary sensitivity, far-field gradient decay, and bounded constraint activation) and construct continuous, physically grounded penalties with state-dependent optimization behavior. For progress, we transfer coordinated safety-progress behaviors from offline scored trajectories, selecting near-optimal targets that minimize initial imitation discrepancy within a bounded quality tolerance. Controlled experiments reveal a positive interaction between explicit safety supervision and near-optimal expert learning, without additional network parameters or inference overhead. On NAVSIM, our supervised lightweight planning head achieves 92.3 PDMS, the highest among compared single-view direct planners. Code is available at https://github.com/lechenh/KKT-Driving",
       "authority": 10,
