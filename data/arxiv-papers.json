@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:52:54.001433+00:00",
+  "generated_at": "2026-12-18T01:22:34.838531+00:00",
   "total_items": 30,
   "items": [
     {
@@ -440,7 +440,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-16T15:12:18+00:00",
       "updated_at": "2026-12-16T15:12:18Z",
-      "title_zh": "不确定机器人机械臂的高阶自适应逆最优安全滤波器",
+      "title_zh": "不确定机器人操纵器的高阶自适应逆最优安全滤波器",
       "relevance": 0.26,
       "description": "In this paper, we propose a high-order adaptive inverse optimal safety filter for robotic manipulators with parametric uncertainties and input uncertainties. While the existing literature mainly focuses on model uncertainties, addressing input uncertainties poses a notably more challenging scenario, as the resulting control gain is unknown and it is unclear how large the safety filters must be to override the unsafe actions via a quadratic program. We overcome this challenge by exploiting the gain margin of inverse optimality. Specifically, we formulate the safety filter design problem as a zero-sum two-player differential game, where the two players are the safety filter and parameter estimation error. We solve the game problem in an inverse manner. To make the game meaningful, it is necessary to decouple the control, learning and safety designs. To this end, we propose an adaptive modular design method with an x-swapping identifier for manipulators, which allows considerable freedom in selecting an estimator best suited to the task at hand. We provide provable guarantees for the gain margin of inverse optimal safety filters. The gain margin is useful, as it can cope with input uncertainties, which, to the best of our knowledge, cannot be addressed by current safety filters. The proposed methods are validated on simulations and hardware experiments on a Franka Research 3 robotic manipulator.",
       "authority": 10,
