@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:50:21.226180+00:00",
+  "generated_at": "2026-12-19T15:16:24.273208+00:00",
   "total_items": 30,
   "items": [
     {
@@ -362,7 +362,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-17T16:39:39+00:00",
       "updated_at": "2026-12-17T16:39:39Z",
-      "title_zh": "HERON-WorldRUA-预览：了解世界而不是记住任务的智能机器人",
+      "title_zh": "HERON-WorldRUA-预览：了解世界而不是记住任务的代理机器人",
       "relevance": 0.26,
       "description": "Agentic robots place a frozen vision-language model in the control loop, promising generality where a new task requires only a new instruction. However, leading agents rely on per-task programs, skill pages, and practice memories, memorizing scene-tuned execution details that fail to transfer across tasks or novel objects. Our analysis of released agents places the bottleneck in execution rather than reasoning, as these per-task priors prove critical not over long horizons but in fine-grained contact and part mating, where most agents fail. This failure stems from encoding policies as code while leaving the physical environment unmodeled. Without tracking scene and grasped objects to validate motions before execution, agents detect unexpected contacts or missed grasps only in subsequent observations, precluding recovery. We therefore propose WorldRUA, a two-level agentic robot whose shared capability level models the robot embodiment, scene geometry, and grasped objects as an explicit state in code. Within each episode, an inner loop writes this state from calibrated RGB views, validates candidate trajectories via zero-step dry runs before execution, and corrects the state online through wrist-camera finger aperture sensing and contact reflexes. At the task level, specification reduces to the success criterion and at most five optional textual hints free of numerical values. Without practice, per-task programs, or depth input, WorldRUA achieves 71.74% success without hints and 74.44% with hints on RoboDojo, surpassing the 68.87% official leader, and transfers zero-shot to 126 unseen RoboVoLo tasks at 89.7%. Code will be released publicly.",
       "authority": 10,
