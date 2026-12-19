@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:20:18.452674+00:00",
+  "generated_at": "2026-12-19T14:50:21.226180+00:00",
   "total_items": 30,
   "items": [
     {
@@ -323,7 +323,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-17T17:58:32+00:00",
       "updated_at": "2026-12-17T17:58:32Z",
-      "title_zh": "DexLoop：用于现实世界机器人训练后的可扩展、可推广、异步学习系统",
+      "title_zh": "DexLoop：用于现实世界机器人训练后的可扩展、可推广的异步学习系统",
       "relevance": 0.26,
       "description": "Obtaining high-performance, deployable robot policies from real-world interaction remains costly in time, computation, and human effort. We present DexLoop, an asynchronous edge-cloud infrastructure for efficient real-robot policy post-training. DexLoop decouples robot execution from cloud-side learning, enabling asynchronous real-world interaction and policy improvement. In single-task evaluations on Dexmal Mirror robots, policies post-trained with DexLoop achieve 95.0% average autonomous success on 10 tasks from RoboChallenge Table30 V2 and 93.1% across 16 challenging manipulation tasks spanning long-horizon, deformable-object, contact-rich, and open-set scenarios. Moreover, the online HIL workflow reduces end-to-end post-training turnaround by 3.9-8.3x and operator collection time by 2x compared with iterative offline SFT + HG-DAgger. System evaluations further demonstrate concurrent operation across 1-16 physical robots and continued cloud training during injected client failures.",
       "authority": 10,
