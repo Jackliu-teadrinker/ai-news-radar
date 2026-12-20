@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T12:44:00.672079+00:00",
+  "generated_at": "2026-12-20T13:14:13.940689+00:00",
   "window_start": "2026-12-20T19:00:00+08:00",
-  "window_end": "2026-12-20T20:44:00.331207+08:00",
+  "window_end": "2026-12-20T21:14:13.000143+08:00",
   "total_items": 4,
   "items": [
     {
@@ -21,9 +21,9 @@
       "relevance": 0.26,
       "authority": 5,
       "depth": 0,
-      "timeliness": 24.5,
+      "timeliness": 24.0,
       "writing_value": 0,
-      "total_score": 55.5,
+      "total_score": 55.0,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -31,7 +31,7 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 24.47797207785977,
+        "tim": 23.97558367146386,
         "writing": 0,
         "depth": 0,
         "secjunk": 0,
@@ -133,7 +133,7 @@
     {
       "id": "3a5445de9489febb1c520970b7ccc559f32caa31",
       "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
-      "title_zh": "视网膜、机器人和雨林：专家解释这一年的非凡科学成果",
+      "title_zh": "视网膜、机器人和雨林：专家解释这一年非凡的科学成果",
       "url": "https://www.nature.com/articles/d41586-026-03860-z",
       "published_at": null,
       "category": "Nature",
