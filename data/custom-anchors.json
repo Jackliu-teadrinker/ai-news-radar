@@ -1,9 +1,51 @@
 {
-  "generated_at": "2026-12-20T15:14:22.336997+00:00",
+  "generated_at": "2026-12-20T15:44:32.563888+00:00",
   "window_start": "2026-12-20T19:00:00+08:00",
-  "window_end": "2026-12-20T23:14:22.019449+08:00",
-  "total_items": 4,
+  "window_end": "2026-12-20T23:44:31.505912+08:00",
+  "total_items": 5,
   "items": [
+    {
+      "id": "a481305454e7f63cc75cea00971987dfaeca903a",
+      "title": "Fanuc introduces high-accuracy robots for machining large metal components - Robotics & Automation News",
+      "title_zh": "Fanuc推出用于加工大型金属部件的高精度机器人 - 机器人与自动化新闻",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeDdyazk0aTVQT2pnMTBycGVOMzFzSElSbVNNSjNjV3F6MDZwRWdXOXkySnhlVzJ3VDlVV29oOGk3YVR0ZlhvMDUtRUZqNTg1NERGdVUtSHFnUVBfZy1FdExrU1NSZWptSTRXcmNxa0RTSmkwN1J3SVN4WERKQUY3M1pHYnczWGtFbzdoS2hISUNaRjdkMHJCUi05QlJCRjhMNkNSbnhCMkFwTkRUN05nekN3aDFJa3JrWDc3NnNoSDRLYzVFanpPWlRucw?oc=5",
+      "published_at": "2026-12-20T15:15:12+00:00",
+      "category": "GN: industrial robot",
+      "gn_label": "robotics",
+      "site_name": "GN: industrial robot",
+      "source": "GN: industrial robot",
+      "site_id": "GN: industrial robot",
+      "description": "Fanuc has expanded its industrial robot portfolio with the M-810 series, designed for machining large metal components i",
+      "ai_score": 65.0,
+      "ai_label": "robotics",
+      "relevance": 0.26,
+      "authority": 5,
+      "depth": 8,
+      "timeliness": 24.5,
+      "writing_value": 5,
+      "total_score": 64.6,
+      "_hx": {
+        "topic": 0,
+        "conflict": 0,
+        "data": 0,
+        "pr_pen": 0,
+        "rel": 26.0,
+        "auth": 5,
+        "tim": 24.512373957832654,
+        "writing": 5,
+        "depth": 8,
+        "secjunk": 0,
+        "junk": 0,
+        "dup_pen": 3.9,
+        "dup_of": false
+      },
+      "hx_topic": 0,
+      "hx_conflict": 0,
+      "hx_data": 0,
+      "hx_pr_penalty": 0,
+      "hx_secjunk_penalty": 0,
+      "hx_dup_penalty": -3.9
+    },
     {
       "id": "c615e60f09af48ccbb5c0f0e14e094a783a29e08",
       "title": "6G工业场景技术试验在武汉启动 机械臂有望告别线缆 - www.itsdw.cn",
@@ -21,9 +63,9 @@
       "relevance": 0.26,
       "authority": 5,
       "depth": 0,
-      "timeliness": 22.0,
+      "timeliness": 21.5,
       "writing_value": 0,
-      "total_score": 53.0,
+      "total_score": 52.5,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -31,7 +73,7 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 21.971933581564162,
+        "tim": 21.4693184022771,
         "writing": 0,
         "depth": 0,
         "secjunk": 0,
@@ -133,7 +175,7 @@
     {
       "id": "3a5445de9489febb1c520970b7ccc559f32caa31",
       "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
-      "title_zh": "视网膜、机器人和雨林：专家解释这一年的非凡科学成果",
+      "title_zh": "视网膜、机器人和雨林：专家解释这一年非凡的科学成果",
       "url": "https://www.nature.com/articles/d41586-026-03860-z",
       "published_at": null,
       "category": "Nature",
@@ -149,7 +191,7 @@
       "depth": 8,
       "timeliness": 0.0,
       "writing_value": 1,
-      "total_score": 36.4,
+      "total_score": 36.2,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -162,7 +204,7 @@
         "depth": 8,
         "secjunk": 0,
         "junk": 0,
-        "dup_pen": 3.6,
+        "dup_pen": 3.8,
         "dup_of": false
       },
       "hx_topic": 0,
@@ -170,7 +212,7 @@
       "hx_data": 0,
       "hx_pr_penalty": 0,
       "hx_secjunk_penalty": 0,
-      "hx_dup_penalty": -3.6
+      "hx_dup_penalty": -3.8
     }
   ],
   "fallback_used": false
