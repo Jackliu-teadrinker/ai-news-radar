@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T11:58:15.910269+00:00",
+  "generated_at": "2026-12-21T12:28:16.259913+00:00",
   "window_start": "2026-12-21T19:00:00+08:00",
-  "window_end": "2026-12-21T19:58:14.690196+08:00",
+  "window_end": "2026-12-21T20:28:14.609883+08:00",
   "total_items": 5,
   "items": [
     {
@@ -21,9 +21,9 @@
       "relevance": 0.26,
       "authority": 5,
       "depth": 8,
-      "timeliness": 24.3,
+      "timeliness": 23.8,
       "writing_value": 5,
-      "total_score": 77.7,
+      "total_score": 77.2,
       "_hx": {
         "topic": 10,
         "conflict": 0,
@@ -31,7 +31,7 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 24.320955782532693,
+        "tim": 23.820847727391456,
         "writing": 5,
         "depth": 8,
         "secjunk": 0,
@@ -63,9 +63,9 @@
       "relevance": 0.26,
       "authority": 5,
       "depth": 0,
-      "timeliness": 24.6,
+      "timeliness": 24.1,
       "writing_value": 0,
-      "total_score": 53.3,
+      "total_score": 52.8,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -73,7 +73,7 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 24.564844671421582,
+        "tim": 24.064736616280342,
         "writing": 0,
         "depth": 0,
         "secjunk": 0,
@@ -175,7 +175,7 @@
     {
       "id": "3a5445de9489febb1c520970b7ccc559f32caa31",
       "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
-      "title_zh": "视网膜、机器人和雨林：专家解释这一年的非凡科学成果",
+      "title_zh": "视网膜、机器人和雨林：专家解释这一年非凡的科学成果",
       "url": "https://www.nature.com/articles/d41586-026-03860-z",
       "published_at": null,
       "category": "Nature",
