@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:07:22.321781+00:00",
+  "generated_at": "2026-12-21T02:36:59.119574+00:00",
   "total_items": 30,
   "items": [
     {
@@ -245,7 +245,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-18T01:21:46+00:00",
       "updated_at": "2026-12-18T01:21:46Z",
-      "title_zh": "从并排陪伴到轮椅推：辅助类人机器人的跨域风险和自主性评估",
+      "title_zh": "从并排陪伴到轮椅推动：辅助类人机器人的跨域风险和自主性评估",
       "relevance": 0.32,
       "description": "Humanoid robots are increasingly considered for older-adult care, but their value depends on how they support everyday activities without compromising safety, personal choice, or human relationships. This study uses a focused critical literature review and two constructed scenarios to examine mobility assistance: non-contact indoor accompaniment for an older adult who walks independently (Scenario A), and a humanoid robot pushing an occupied wheelchair, along an indoor to outdoor route (Scenario B). Both are assessed through six shared dimensions: care needs and control over movement; safety, failure modes and human intervention; autonomy, consent and dignity; privacy, equity and social impact; caregiver workload and cost; and technical maturity and strength of evidence. The comparison identifies different levels of risk and readiness. Indoor accompaniment may justify a restricted, supervised study only after tracking, interruption handling, stopping behavior and access to staff have been tested. Wheelchair pushing adds coupled physical dynamics, braking constraints and potentially severe consequences if control is lost; the evidence reviewed does not establish safe unsupervised outdoor operation. Across both scenarios, successful assistance requires practical user control, acceptable alternatives, dependable recovery procedures and clear institutional accountability. We therefore recommend staged evaluation using measures of safe recovery, participation, user choice, staff workload and total service cost rather than task completion alone.",
       "authority": 10,
@@ -752,7 +752,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-18T01:48:24+00:00",
       "updated_at": "2026-12-18T01:48:24Z",
-      "title_zh": "DexPrism：将演示期货解耦为灵巧 VLA 的潜在预期和流程校正",
+      "title_zh": "DexPrism：将演示期货解耦为灵巧 VLA 的潜在预期和流程修正",
       "relevance": 0.2,
       "description": "Dexterous manipulation requires coordinating arm transport, wrist rotation, and finger articulation through contact, where minor pre-contact errors often cause grasp misses or stalls. Standard vision-language-action (VLA) policies trained with behavior cloning supervise only current actions from current observations, giving the policy no explicit signal about how motions unfold or how contact shifts the required action velocity. We present DexPrism, a training framework that decouples demonstration futures into two complementary supervision paths over a shared dexterity-adapted V-JEPA 2 latent space. First, action-conditioned future-latent alignment supervises training-only query tokens in the vision-language model (VLM) so that its causal features anticipate arm-hand dynamics. Second, multimodal privileged flow distillation evaluates the same flow policy with and without recorded future visual latents and physical object state, and trains a lightweight causal residual adapter to predict the resulting velocity correction. At deployment, all future queries, visual predictors, and privileged inputs are removed, leaving only the residual adapter on top of OpenPI $π_{0.5}$ with standard RGB, proprioception, and language inputs. Across 11 DexJoCo tasks, DexPrism raises rand-obj mean success from 52.0% to 62.6% (+10.6 pp), outperforming both single-path variants on 10 of 11 tasks while also improving full scene randomization (39.4%) and multi-task training (52.8%). Trained separately on two additional hands, DexPrism transfers across embodiments and simulators, raising DexJoCoX LinkerHand L20 success to 33.9% (+3.9 pp) and VTLA-Bench LinkerHand O6 placement in IsaacSim to 87.5% (+15.0 pp).",
       "authority": 10,
