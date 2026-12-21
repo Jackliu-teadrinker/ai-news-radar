@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:30:11.122504+00:00",
+  "generated_at": "2026-12-21T07:58:17.877374+00:00",
   "total_items": 30,
   "items": [
     {
@@ -128,7 +128,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-18T18:58:48+00:00",
       "updated_at": "2026-12-18T18:58:48Z",
-      "title_zh": "通过代理重置合成进行无拟态人形机车操作",
+      "title_zh": "通过代理重置合成进行无拟态人形机器人控制",
       "relevance": 0.32,
       "description": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We hypothesize that when learning contact-rich skills on high-degree-of-freedom robots, the benefit of diverse resets depends on the range of intermediate interactions the robot can sustain as the policy takes control. We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references. At its core, agentic reset synthesis uses a coding agent to generate and validate forceful resets across the task's operating envelope. Each reset restores actuator targets and low-level controller history alongside the physical state of the robot and scene, preserving the effort needed to sustain load-bearing contacts. From these states, the policy explores in Cartesian space using a frozen behavior foundation model as a balance prior. Across diverse humanoid loco-manipulation tasks, we train policies with a shared reward. We evaluate ResetBot against baselines and study its learning dynamics. We further assessed sim-to-real transfer of the learned policy on a physical humanoid.",
       "authority": 10,
@@ -362,7 +362,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-18T16:13:48+00:00",
       "updated_at": "2026-12-18T16:13:48Z",
-      "title_zh": "从间歇性到持续性机器人使用代理进行长视野移动操纵",
+      "title_zh": "从间歇性到持续性机器人使用代理进行长视野移动操作",
       "relevance": 0.26,
       "description": "General-purpose robot-use agents (RUAs) offer a flexible way to perform mobile manipulation by composing perception and control skills through tool interfaces without task-specific pipelines. However, conventional RUAs remain episodic: turn-based, request-response interaction decouples agent reasoning from continuous perception, asynchronous execution, and persistent physical state. When sequential mobile manipulation tasks arrive online without prior knowledge of future goals, this mismatch causes excessive decision overhead, redundant physical travel, and cross-task failures. To move from episodic to continual RUAs without changing the model or robot executor, we identify complementary roles of interaction continuity and persistent experience reuse in reducing agent-side overhead and improving physical execution efficiency. We realize both through a persistent agent-robot runtime that couples shared spatial access, agent-directed proactive coordination, and evidence-backed memory over a common world state. Across three scenes with eight sequentially issued tasks each, our runtime raises completion from 91.7% to 99.2% while cutting responses by 62.3%, tokens by 77.9%, and travel by 27.5% over conventional tool use. Under fresh-session resets, our memory backend reaches 95.0% completion (vs. 85.0% and 87.5% with adapted 3D-Mem and DovSG backends) while cutting travel by 25.3%-25.8% and tokens by 27.2%-36.1%, and shows initial transfer to multi-target lifelong navigation on HabitatGS.",
       "authority": 10,
