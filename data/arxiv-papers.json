@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:03:12.239867+00:00",
+  "generated_at": "2026-12-21T16:43:23.386583+00:00",
   "total_items": 30,
   "items": [
     {
@@ -596,7 +596,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-18T16:52:53+00:00",
       "updated_at": "2026-12-18T16:52:53Z",
-      "title_zh": "GFC：生成模仿学习的几何优先腐败",
+      "title_zh": "GFC：生成模仿学习的几何优先腐蚀",
       "relevance": 0.26,
       "description": "Generative policies model expressive action distributions for robotic manipulation, but standard Gaussian corruption does not explicitly account for dependencies across the action horizon. To address this issue, we propose \\textbf{G}eometry-\\textbf{F}irst \\textbf{C}orruption (GFC), which generates noisy trajectories by applying random deformations to a trajectory-level Riemannian metric. The metric captures action geometry and temporal coupling and is further refined using cross-segment predictive responses to structured perturbations. At each forward step, a random self-adjoint field deforms the metric through a matrix exponential, and a metric-gradient flow induces trajectory motion without an additional coordinate-noise draw. This connects demonstration geometry along the action horizon with stochastic corruption across successive noising steps. We derive path-wise bounds on trajectory motion and predictive response, and specify reverse-learning objectives and requirements for the terminal source distribution. Experiments in simulation and on real robots demonstrate improved trajectory quality and policy performance. More broadly, GFC offers a stochastic-geometric approach to generative modeling, allowing learned data structure to shape the corruption process itself.",
       "authority": 10,
