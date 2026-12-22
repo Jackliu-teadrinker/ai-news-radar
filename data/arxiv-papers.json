@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:25:11.997564+00:00",
+  "generated_at": "2026-12-22T05:48:16.100982+00:00",
   "total_items": 30,
   "items": [
     {
@@ -674,7 +674,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-20T06:01:43+00:00",
       "updated_at": "2026-12-20T06:01:43Z",
-      "title_zh": "训练更努力，转移更轻松：接触丰富的双手提取中的隐藏部队制度覆盖",
+      "title_zh": "训练更努力，转移更轻松：接触丰富的双手提取中隐藏的部队制度覆盖",
       "relevance": 0.26,
       "description": "Robot learning datasets are often curated for visual and semantic diversity, but contact-rich manipulation can also depend on coverage over physical regimes that are not visually indicated by object appearance. We study this issue through bimanual stopper removal using a programmable bottle-like platform that varies nominal motor-referenced pulling resistance while preserving external appearance and task geometry. Using ACT, training on higher resistance regimes transfers reliably to lower regimes, including the no-added-resistance baseline, whereas upward transfer is substantially weaker. Trajectory-extension controls show that deliberately extending lower-regime post-grasp motion improves some upward transfer but does not reproduce high-resistance training; the transfer ordering tracks sustained loading exposure rather than trajectory length. Fixed-budget mixtures further show that limited high-resistance data can expand the reliable operating range, while real-bottle pressure-condition experiments reproduce the harder-to-easier trend outside the programmable device. Website: force-regime.github.io/Force-Regime",
       "authority": 10,
