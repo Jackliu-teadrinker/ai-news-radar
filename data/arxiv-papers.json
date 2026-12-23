@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:07:13.961834+00:00",
+  "generated_at": "2026-12-23T00:48:25.182199+00:00",
   "total_items": 30,
   "items": [
     {
@@ -674,7 +674,7 @@
       "category": "cs.RO",
       "published_at": "2026-12-21T17:29:28+00:00",
       "updated_at": "2026-12-21T17:29:28Z",
-      "title_zh": "FlowCloth：通过条件流匹配进行机器人操作的实时布料状态估计",
+      "title_zh": "FlowCloth：通过条件流匹配对机器人操作进行实时布料状态估计",
       "relevance": 0.26,
       "description": "Closed-loop cloth manipulation needs the full 3D state of the cloth, including its self-occluded layers, from a single depth view at camera rate. Diffusion-based estimators can represent this ambiguity, but their iterative sampling is too slow for control. We present FlowCloth, a 4-step conditional flow-matching estimator that predicts the full cloth mesh from a partial point cloud. On the test set of the TRTM dataset, with the same architecture and data, it is more accurate than its diffusion counterpart and 25x faster. This dataset targets crumpled cloth. We complement it with 11k simulated table-top folds, which lower the folded-corner error of FlowCloth and of the TRTM GNN by more than 10x. In real-cloth experiments, training on fold data alone causes false fold estimations on flat cloth, which we resolve with an observation relief and a size-aware template. On 40 real folding rollouts, FlowCloth fits the observed cloth with a Chamfer distance of 5.8 mm, against 12.1 mm for TRTM with the same folds and about 10 mm for diffusion, at 12.7 FPS on a consumer GPU. A 1-step contour-only variant of FlowCloth runs at 23 FPS and, with a fold planner, grasped a corner in all 10 robot trials and reached the goal in 8. Project page: https://flow-cloth.github.io/",
       "authority": 10,
