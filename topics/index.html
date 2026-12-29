@@ -3,56 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>虎嗅爆文选题雷达</title>
+<title>每日选题 · 机器人新闻雷达</title>
 <style>
-:root{--bg:#0e1116;--panel:#161b22;--line:#2a323d;--fg:#e6edf3;--muted:#8b949e;--acc:#ff7a45;--acc2:#4ea1ff;--ok:#3fb950;}
+:root{--bg:#f5f6f4;--surface:#ffffff;--surface-soft:#f9faf8;--ink:#1c1e21;--ink-2:#4a4f57;--muted:#8a9099;--line:#e6e8e4;--line-strong:#d5d8d2;--accent:#0e6e78;--accent-soft:#e6f2f3;--warm:#b55231;--warm-soft:#f8ece5;--good:#1f7a4d;--good-soft:#e8f3ec;--radius:12px;--radius-sm:8px;--shadow-sm:0 1px 2px rgba(20,25,25,.04);--shadow:0 2px 10px rgba(20,25,25,.05);}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;font-size:14px;line-height:1.75}
-header{padding:22px 28px 12px;border-bottom:1px solid var(--line)}
-h1{margin:0;font-size:20px}
-h1 span{color:var(--acc)}
-.sub{color:var(--muted);font-size:12px;margin-top:4px}
-nav{display:flex;gap:8px;flex-wrap:wrap;padding:12px 28px;border-bottom:1px solid var(--line)}
-nav a{padding:3px 12px;border:1px solid var(--line);border-radius:14px;color:var(--muted);text-decoration:none;font-size:12px}
-nav a.on{background:var(--acc);border-color:var(--acc);color:#0e1116;font-weight:600}
-main{padding:14px 28px 40px;max-width:1040px}
-h2.day{font-size:15px;margin:24px 0 6px;color:var(--acc2);letter-spacing:.5px;font-weight:600}
+html,body{margin:0;min-height:100%;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.shell{max-width:1080px;margin:0 auto;padding:28px 20px 56px}
+.hero{display:flex;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);margin-bottom:18px}
+.hero-logo{width:52px;height:52px;border-radius:var(--radius-sm);background:var(--surface);box-shadow:var(--shadow-sm);padding:4px}
+.hero h1{margin:0;font-size:22px;line-height:1.3}
+.hero .sub{color:var(--muted);font-size:13px;margin-top:4px}
+.hero-side{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink-2);border-radius:999px;padding:6px 14px;font-size:13px;text-decoration:none}
+.pill:hover{border-color:var(--accent);color:var(--accent)}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 6px}
+nav a{padding:4px 12px;border:1px solid var(--line-strong);border-radius:999px;color:var(--ink-2);text-decoration:none;font-size:12px;background:var(--surface)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+h2.day{font-size:14px;margin:26px 0 8px;color:var(--ink-2);font-weight:600;letter-spacing:.3px}
 h2.day small{color:var(--muted);font-weight:400;margin-left:8px}
-h3.grp{font-size:13px;margin:18px 0 4px;color:var(--muted);font-weight:600;letter-spacing:1px}
-h3.grp.niche{color:var(--ok)}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:14px 0}
-.mtitle{font-size:19px;font-weight:700;line-height:1.5}
-.num{color:var(--acc);font-weight:700;margin-right:10px}
-.tjudge{margin-top:8px;color:#cdd9e5;font-size:14px}
-.tjudge b{color:var(--muted);font-weight:400;margin-right:8px}
-.sec{margin-top:12px;border-left:2px solid #2f3b48;padding:2px 0 2px 12px}
-.shead{font-size:15px;font-weight:600;color:var(--acc2)}
+h3.grp{font-size:13px;margin:18px 0 6px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+h3.grp.niche{color:var(--warm)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin:12px 0;box-shadow:var(--shadow-sm)}
+.mtitle{font-size:18px;font-weight:700;line-height:1.5}
+.num{color:var(--accent);font-weight:700;margin-right:10px}
+.tjudge{margin-top:8px;color:var(--ink-2);font-size:14px}
+.tjudge b{color:var(--muted);font-weight:600;margin-right:8px}
+.sec{margin-top:12px;border-left:2px solid var(--accent-soft);padding:2px 0 2px 12px}
+.shead{font-size:15px;font-weight:600;color:var(--accent)}
 .srow{display:flex;gap:8px;margin-top:3px;font-size:13px}
-.srow .k{flex:0 0 34px;color:var(--muted);font-size:12px}
-.srow .v{flex:1;color:#cdd9e5}
-.close{margin-top:12px;color:var(--ok);font-size:14px}
-.close b{color:var(--muted);font-weight:400;margin-right:8px}
+.srow .k{flex:0 0 34px;color:var(--muted);font-size:12px;padding-top:2px}
+.srow .v{flex:1;color:var(--ink-2)}
+.close{margin-top:12px;color:var(--warm);font-size:14px;font-weight:600}
+.close b{color:var(--muted);font-weight:600;margin-right:8px}
 /* legacy */
 .view{font-size:17px;font-weight:600;line-height:1.55}
 .row{margin-top:10px;display:flex;gap:10px}
 .k{flex:0 0 42px;color:var(--muted);font-size:12px;padding-top:2px}
-.v{flex:1;color:#cdd9e5}
-.v.thesis{color:#e6edf3}
-.struct{margin-top:12px;background:#1c232c;border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.v{flex:1;color:var(--ink-2)}
+.v.thesis{color:var(--ink)}
+.struct{margin-top:12px;background:var(--surface-soft);border:1px solid var(--line);border-radius:var(--radius-sm);padding:10px 14px}
 .struct .h{font-size:12px;color:var(--muted);margin-bottom:4px}
 .struct .s{display:flex;gap:10px;margin:4px 0;font-size:13px}
-.struct .s .l{flex:0 0 78px;color:var(--acc2)}
-.struct .s .t{flex:1;color:#cdd9e5}
+.struct .s .l{flex:0 0 78px;color:var(--accent)}
+.struct .s .t{flex:1;color:var(--ink-2)}
 </style>
 </head>
 <body>
-<div style="padding:12px 28px 0;font-size:13px"><a href="../" style="color:#4ea1ff;text-decoration:none">← 返回机器人新闻雷达</a></div>
-<header>
-  <h1>虎嗅爆文选题雷达 <span>2026-12-28 ~ 2026-12-29</span></h1>
-  <div class="sub">每天 Top10 · 母标题 → 四段子标题（各带反差＋论点＋论据）→ 收束 · 数字须回源核验 · 历史日期保留</div>
-</header>
-<nav><a class="on" href="#d-2026-12-29">2026-12-29</a><a class="" href="#d-2026-12-28">2026-12-28</a></nav>
-<main><section id="d-2026-12-29"><h2 class="day">2026-12-29<small>15 条</small></h2><h3 class="grp">热门 Top10</h3>
+<div class="shell">
+  <header class="hero">
+    <img class="hero-logo" src="../assets/logo.svg" alt="机器人新闻雷达">
+    <div>
+      <h1>每日选题</h1>
+      <div class="sub">虎嗅爆文选题雷达 · 2026-12-28 ~ 2026-12-29 · 每天 10 条热门 + 5 条冷门小众</div>
+    </div>
+    <div class="hero-side">
+      <a class="pill" href="../">← 返回机器人新闻雷达</a>
+    </div>
+  </header>
+  <nav><a class="on" href="#d-2026-12-29">2026-12-29</a><a class="" href="#d-2026-12-28">2026-12-28</a></nav>
+  <section class="list"><section id="d-2026-12-29"><h2 class="day">2026-12-29<small>15 条</small></h2><h3 class="grp">热门 Top10</h3>
 <div class="card"><div class="mtitle"><span class="num">1</span>一只手卖 4 万元，比整台机器人还贵</div><div class="tjudge"><b>总判断</b>整机在打价格战，最贵的那一环却打不下来，因为它不在整机厂手里。</div><div class="sec"><div class="shead">一｜整机 2.99 万，手 4 万：降价降不到手上</div><div class="srow"><div class="k">论点</div><div class="v">整机售价已经低于一只手的价格，降本空间被上游先吃掉。</div></div><div class="srow"><div class="k">论据</div><div class="v">12 月 26 日报道，人形机器人用的灵巧手单只售价 4 万元以上，宇树 R1 系列整机起售价 2.99 万元；12 月 23 日雷科技把这轮称为&quot;下一战场&quot;，切入点是手的结构与集成难度高于整机其他部件。</div></div></div><div class="sec"><div class="shead">二｜贵在集成：一只手已经能撑起一家 IPO</div><div class="srow"><div class="k">论点</div><div class="v">单只手的集成密度，足以让它独立成为一个资本市场标的。</div></div><div class="srow"><div class="k">论据</div><div class="v">12 月 20 日彭博报道，灵巧手厂商舞肌以保密形式向港交所递交上市文件，公司 2019 年成立，正值 95 后创始人归国创业；12 月 20 日至 21 日多家媒体转引同一报道，称其为宇树供应商，被写成&quot;英伟达看上的灵巧手&quot;。</div></div></div><div class="sec"><div class="shead">三｜整机越便宜，上游越硬气</div><div class="srow"><div class="k">论点</div><div class="v">整机让利换量，采购量越大，上游议价权越高，毛利被向上转移。</div></div><div class="srow"><div class="k">论据</div><div class="v">手价（4 万元+）高于整机起售价（2.99 万元），价差先落在整机账上（12-26）；同月另一头上游也涨价——摩根士丹利 12 月 22 日给 2050 年减速机需求 323 倍，12 月 25 日减速器概念批量封板。</div></div></div><div class="sec"><div class="shead">四｜手价跌破整机一半，才叫量产</div><div class="srow"><div class="k">论点</div><div class="v">可证伪指标是手价占整机售价的比例，它决定 10 万台的产量能不能变成毛利。</div></div><div class="srow"><div class="k">论据</div><div class="v">赛迪研究院 12 月 26 日预计 2026 年全年人形机器人产量突破 10 万台；若手价不降，每一台的成本里都有近一半固定在上游。</div></div></div><div class="close"><b>收束</b>谁定手的价，谁定价整机。</div></div>
 <div class="card"><div class="mtitle"><span class="num">2</span>一年造出 4000 台，优必选不再缺产能</div><div class="tjudge"><b>总判断</b>造得出来已经不是问题，接下来要回答的是账本和工位。</div><div class="sec"><div class="shead">一｜从 1000 台到 5000 台，只用了一年</div><div class="srow"><div class="k">论点</div><div class="v">产能爬坡的速度已经超过订单增速，产线这一关过了。</div></div><div class="srow"><div class="k">论据</div><div class="v">12 月 26 日，优必选柳州超级智慧工厂第 5000 台工业人形机器人 Walker S3 下线；12 月 27 日 IT之家对比，第 1000 台下线是恰好一年前，而首台 Walker S 亮相是 2023 年 12 月 29 日。</div></div></div><div class="sec"><div class="shead">二｜下线 5000 台，公开订单只有几千万</div><div class="srow"><div class="k">论点</div><div class="v">产能规模与已披露订单差两个数量级，缺口在客户端不在产线。</div></div><div class="srow"><div class="k">论据</div><div class="v">12 月 25 日报道，速腾聚创与深圳曦元签的两年交易上限合计 7400 万元，东方精工子公司披露的已签约订单约 8300 万元；同一周行业产量口径是上半年 4 万台、全年望 10 万台。</div></div></div><div class="sec"><div class="shead">三｜被高估的是下线台数，被低估的是在岗时长</div><div class="srow"><div class="k">论点</div><div class="v">产线看下线，客户看在岗，两个数字一直没被放在一起。</div></div><div class="srow"><div class="k">论据</div><div class="v">12 月 28 日央视报道说请机器人&quot;上班&quot;这笔账并不好算，部分工厂引入机器人是为填补扩产带来的用工缺口；12 月 25 日媒体报道也指出，订单含金量仍待提升。</div></div></div><div class="sec"><div class="shead">四｜下一个节点不是 10000 台，是稼动率</div><div class="srow"><div class="k">论点</div><div class="v">可证伪指标从产量换成在岗率与换线成本，若稼动率不涨，产能只是库存。</div></div><div class="srow"><div class="k">论据</div><div class="v">12 月 26 日赛迪研究院口径称全年产量预计破 10 万台；而优必选 5000 台下线当天，行业没有同步公布在岗台数。</div></div></div><div class="close"><b>收束</b>造出来是本事，卖出去、用起来才是生意。</div></div>
 <div class="card"><div class="mtitle"><span class="num">3</span>整机还在抢名次，上游只剩 5 家</div><div class="tjudge"><b>总判断</b>产业的第一轮集中发生在零部件，不在整机。</div><div class="sec"><div class="shead">一｜5 家公司拿下 85% 市场，价格战提前开打</div><div class="srow"><div class="k">论点</div><div class="v">上游集中度已经高过整机，份额战先在上游打。</div></div><div class="srow"><div class="k">论据</div><div class="v">12 月 21 日报道引《中国具身智能商业化报告（2026）》称，具身智能上游 5 家公司拿下 85% 市场份额，价格战提前开打；同一时期整机厂仍在扩产、抢场景。</div></div></div><div class="sec"><div class="shead">二｜集中不是成熟，是议价权上移</div><div class="srow"><div class="k">论点</div><div class="v">可选供应商变少，整机越扩产，上游地位越稳，毛利向上游转移。</div></div><div class="srow"><div class="k">论据</div><div class="v">同一篇报道把&quot;上游 85% 份额&quot;与&quot;价格战提前开打&quot;并列，说明这一轮价格由上游发动（12-21）；12 月 26 日赛迪称全年产量将破 10 万台，产量越大上游份额越值钱。</div></div></div><div class="sec"><div class="shead">三｜标准也在替上游划地盘</div><div class="srow"><div class="k">论点</div><div class="v">规则先落到零部件，谁参与定标准，谁就拿走资格。</div></div><div class="srow"><div class="k">论据</div><div class="v">12 月 21 日，人形机器人领域 5 项标准正式发布实施，覆盖电驱动一体化关节、灵巧手、训练场构建、训练数据管理和智能化能力分级；12 月 20 日报道九部门已定下 2028 年前至少 100 项标准的时间表。</div></div></div><div class="sec"><div class="shead">四｜看报价：一季度零部件会不会继续降</div><div class="srow"><div class="k">论点</div><div class="v">可证伪指标是 2027 年一季度零部件报价。</div></div><div class="srow"><div class="k">论据</div><div class="v">若上游不降，整机的毛利改善无从谈起；若上游降了，说明 85% 的份额还没变成定价权。</div></div></div><div class="close"><b>收束</b>谁定零部件的价，谁定整机的毛利。</div></div>
@@ -79,6 +89,7 @@ h3.grp.niche{color:var(--ok)}
 <div class="card"><div class="mtitle"><span class="num">7</span>400 人的 AI，和它以外的所有人</div><div class="tjudge"><b>总判断</b>李飞飞那句话说的是权力结构，不是技术路线。</div><div class="sec"><div class="shead">一｜&quot;AI 属于全人类，而非硅谷那 400 人&quot;</div><div class="srow"><div class="k">论点</div><div class="v">她把受益面与决策面之间的落差摆上了台面。</div></div><div class="srow"><div class="k">论据</div><div class="v">12 月 2 日，李飞飞说&quot;AI 属于全人类，而非硅谷那 400 人&quot;，并提醒真正的风险是人类主动退场（36氪）。</div></div></div><div class="sec"><div class="shead">二｜同期 AMD 把成立两年的 World Labs 收进版图</div><div class="srow"><div class="k">论点</div><div class="v">前沿看着开放，动作全是资本。</div></div><div class="srow"><div class="k">论据</div><div class="v">同篇报道提到，半个月前 AMD 把李飞飞联合创办、成立两年的 World Labs 纳入版图。</div></div></div><div class="sec"><div class="shead">三｜&quot;技术平权&quot;最省事，也最容易骗人</div><div class="srow"><div class="k">论点</div><div class="v">开源降了使用门槛，没降算力与数据的门槛。</div></div><div class="srow"><div class="k">论据</div><div class="v">她提醒&quot;人类主动退场&quot;；同期 AMD 的收购动作说明方向仍由少数公司决定（12-02）。</div></div></div><div class="sec"><div class="shead">四｜看算力与数据的实际分配比例</div><div class="srow"><div class="k">论点</div><div class="v">可证伪指标是算力与数据握在谁手里。</div></div><div class="srow"><div class="k">论据</div><div class="v">前沿投入仍在少数公司，这句话就成立。</div></div></div><div class="close"><b>收束</b>400 人是靶子，错配才是问题。</div></div>
 <div class="card"><div class="mtitle"><span class="num">8</span>特斯拉一家 100 万台产能，快够全球用</div><div class="tjudge"><b>总判断</b>产能是公司目标，出货是产业链给的约束。</div><div class="sec"><div class="shead">一｜马斯克给的是 100 万台年产能</div><div class="srow"><div class="k">论点</div><div class="v">公司目标被当成了产业上限。</div></div><div class="srow"><div class="k">论据</div><div class="v">12 月 4 日股东大会，马斯克说弗里蒙特目标年产能 100 万台、明年四季度规模化生产，奥斯汀同步新建机器人工厂。</div></div></div><div class="sec"><div class="shead">二｜三天前 Omdia 给的是 2031 年全球 112 万台</div><div class="srow"><div class="k">论点</div><div class="v">两个数字的时间轴和主体都不一样。</div></div><div class="srow"><div class="k">论据</div><div class="v">Omdia 12 月 3 日预测 2031 年全球人形机器人出货 112 万台、2025 至 2031 年复合增速 105%。</div></div></div><div class="sec"><div class="shead">三｜最卡的一环是手，不是产线</div><div class="srow"><div class="k">论点</div><div class="v">灵巧手与触觉反馈决定 100 万台能不能真出货。</div></div><div class="srow"><div class="k">论据</div><div class="v">Omdia 同文把带触觉反馈的灵巧手列为最大瓶颈；12 月 26 日报道单只灵巧手售价 4 万元以上。</div></div></div><div class="sec"><div class="shead">四｜看谁给这 100 万台供手</div><div class="srow"><div class="k">论点</div><div class="v">可证伪指标是灵巧手产能。</div></div><div class="srow"><div class="k">论据</div><div class="v">100 万 ÷ 112 万约 89%（待核），卖方在手上。</div></div></div><div class="close"><b>收束</b>产业链要算的是谁给这 100 万台供手。</div></div>
 <div class="card"><div class="mtitle"><span class="num">9</span>造车 12 年交 20 台，换赛道也带不走量产</div><div class="tjudge"><b>总判断</b>缺的是量产与现金流，不是赛道。</div><div class="sec"><div class="shead">一｜12 年、近 40 亿美元、交付不到 20 台</div><div class="srow"><div class="k">论点</div><div class="v">换赛道之前，账已经算得很清楚。</div></div><div class="srow"><div class="k">论据</div><div class="v">12 月 14 日贾跃亭宣布 FF 放弃整车业务，此前 12 年造车花掉近 40 亿美元，交付不到 20 台。</div></div></div><div class="sec"><div class="shead">二｜FFAI 与 FFR 拆成两家上市公司</div><div class="srow"><div class="k">论点</div><div class="v">用分工换融资通道。</div></div><div class="srow"><div class="k">论据</div><div class="v">12 月 14 日公告，FFAI 聚焦 Physical AI 机器人产业链，FFR 继续整车相关业务，形成双上市公司体系。</div></div></div><div class="sec"><div class="shead">三｜机器人不是低门槛，量产依赖同一套供应链</div><div class="srow"><div class="k">论点</div><div class="v">&quot;机器人更容易&quot;这个救命假设没有证据。</div></div><div class="srow"><div class="k">论据</div><div class="v">同期 FT 报道的约 30 家倒闭企业都在同一条供应链上（12-25）；12 月 25 日披露的订单仍是千万元级。</div></div></div><div class="sec"><div class="shead">四｜看 FFAI 是否披露机器人订单与交付</div><div class="srow"><div class="k">论点</div><div class="v">可证伪指标是订单和交付量。</div></div><div class="srow"><div class="k">论据</div><div class="v">只讲产业链延展、不讲交付，转型就还没落地。</div></div></div><div class="close"><b>收束</b>换赛道，换不掉交付能力。</div></div>
-<div class="card"><div class="mtitle"><span class="num">10</span>105% 的复合增速，前提是先干容错的活</div><div class="tjudge"><b>总判断</b>高容错岗位接得住台数，接不住单价。</div><div class="sec"><div class="shead">一｜Omdia：2031 年 112 万台，2025 至 2031 年复合 105%</div><div class="srow"><div class="k">论点</div><div class="v">增速预测建立在当下的部署结构上。</div></div><div class="srow"><div class="k">论据</div><div class="v">Omdia 12 月 3 日预测 2031 年全球出货 112 万台、复合增速 105%，并称 2026 年约 70% 的部署集中在客服、餐饮、物流等容错较高场景。</div></div></div><div class="sec"><div class="shead">二｜七成在低门槛岗位，说明单价还没解题</div><div class="srow"><div class="k">论点</div><div class="v">先上岗的地方，决定了收入的量级。</div></div><div class="srow"><div class="k">论据</div><div class="v">Counterpoint 12 月 3 日统计，2026 年三季度全球出货超 1.6 万台、年内累计 3.8 万台。</div></div></div><div class="sec"><div class="shead">三｜台数先到、单价后到，是这门生意的顺序</div><div class="srow"><div class="k">论点</div><div class="v">先解台数，再解单价。</div></div><div class="srow"><div class="k">论据</div><div class="v">Omdia 同文把带触觉反馈的灵巧手列为最大瓶颈；12 月 26 日报道手价 4 万元以上。</div></div></div><div class="sec"><div class="shead">四｜看灵巧手解锁后场景会不会上移</div><div class="srow"><div class="k">论点</div><div class="v">可证伪指标是部署场景向高单价迁移。</div></div><div class="srow"><div class="k">论据</div><div class="v">场景不上移，105% 就只是台数的增速。</div></div></div><div class="close"><b>收束</b>灵巧手解锁的是单价，不是台数。</div></div></section></main>
+<div class="card"><div class="mtitle"><span class="num">10</span>105% 的复合增速，前提是先干容错的活</div><div class="tjudge"><b>总判断</b>高容错岗位接得住台数，接不住单价。</div><div class="sec"><div class="shead">一｜Omdia：2031 年 112 万台，2025 至 2031 年复合 105%</div><div class="srow"><div class="k">论点</div><div class="v">增速预测建立在当下的部署结构上。</div></div><div class="srow"><div class="k">论据</div><div class="v">Omdia 12 月 3 日预测 2031 年全球出货 112 万台、复合增速 105%，并称 2026 年约 70% 的部署集中在客服、餐饮、物流等容错较高场景。</div></div></div><div class="sec"><div class="shead">二｜七成在低门槛岗位，说明单价还没解题</div><div class="srow"><div class="k">论点</div><div class="v">先上岗的地方，决定了收入的量级。</div></div><div class="srow"><div class="k">论据</div><div class="v">Counterpoint 12 月 3 日统计，2026 年三季度全球出货超 1.6 万台、年内累计 3.8 万台。</div></div></div><div class="sec"><div class="shead">三｜台数先到、单价后到，是这门生意的顺序</div><div class="srow"><div class="k">论点</div><div class="v">先解台数，再解单价。</div></div><div class="srow"><div class="k">论据</div><div class="v">Omdia 同文把带触觉反馈的灵巧手列为最大瓶颈；12 月 26 日报道手价 4 万元以上。</div></div></div><div class="sec"><div class="shead">四｜看灵巧手解锁后场景会不会上移</div><div class="srow"><div class="k">论点</div><div class="v">可证伪指标是部署场景向高单价迁移。</div></div><div class="srow"><div class="k">论据</div><div class="v">场景不上移，105% 就只是台数的增速。</div></div></div><div class="close"><b>收束</b>灵巧手解锁的是单价，不是台数。</div></div></section></section>
+</div>
 </body>
 </html>
