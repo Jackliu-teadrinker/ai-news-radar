@@ -140,6 +140,10 @@ function normalizeSourceCategory(source) {
 
 // Jack 2026-05-18: return the GN category for an item (checks ai_label first, then source)
 function itemGnCategory(item) {
+  // 2026-12-29: 资本事件按内容标记优先——主 feed 里标题命中融资/IPO/递表/招股且
+  // 机器人相关度够高的条目（capital_event=true）直接归入「资本事件」分类，
+  // 不再只靠已移除的专用 GN 资本源（每天只带 1~2 条）。
+  if (item.capital_event) return "GN: 资本事件";
   const labelGn = AI_LABEL_TO_GN[item.ai_label];
   if (labelGn) return labelGn;
   if (Object.values(AI_LABEL_TO_GN).includes(item.ai_label)) return item.ai_label;

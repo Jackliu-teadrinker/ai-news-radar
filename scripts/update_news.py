@@ -627,6 +627,36 @@ CAPITAL_TIER = [
     'series a','series b','series c',
 ]
 
+# 2026-12-29: 资本事件内容打标（替代专用 GN 资本源）
+# 背景：专用源（GN: 资本事件 / 智元资本 等 6 个）用 OR 宽搜 + when=7d，被 Google 按相关度
+# 排序后每天只带 1~2 条进 24h 窗，且漏掉当天重磅（蚂蚁灵波 60 亿、橡鹿数亿都没命中）。
+# 改法：从主 feed 里按「标题命中资本词 + 机器人相关度够高」打标 capital_event=true，
+# 前端「资本事件」分类直接按这个标记取，时效跟主 feed 的 19:00 锚点窗一致。
+CAPITAL_EVENT_PAT = re.compile(
+    r'融资|募资|递表|招股|IPO|Pre-?IPO|上市申请|港交所|科创板|创业板|北交所|'
+    r'战略投资|领投|跟投|天使轮|种子轮|[A-F]\+?轮|轮融资|'
+    r'并购|收购|挂牌|公开发行|募资额|发行价|'
+    r'funding|raises|raised|series [a-e]|seed round|acquir|merger|IPO',
+    re.I,
+)
+# 伪资本事件：券商融资余额/融资融券行情、上市公司"暂无收购计划"、纯股价快讯
+CAPITAL_EVENT_NOISE_PAT = re.compile(
+    r'融资余额|融资融券|融资买入|融资净买入|融资盘|融资客|'
+    r'暂无.{0,20}计划|没有.{0,20}计划|不涉及.{0,10}(收购|并购)|'
+    r'涨停|跌停|收评|收涨|收跌|异动|拉升',
+)
+
+def is_capital_event(title: str, relevance: float) -> bool:
+    """标题命中融资/IPO/递表/招股类事件词，且机器人相关度够高（非噪声行情）。"""
+    t = title or ''
+    # 0.48：T1 0.80 / T2 0.65 / 资本词 0.72 都过；T3 physical AI 0.50 也过（MirroS 这类
+    # 只命中 Physical AI 的融资稿），0.35 兜底档（与机器人无关）挡掉。
+    if relevance < 0.48:
+        return False
+    if CAPITAL_EVENT_NOISE_PAT.search(t):
+        return False
+    return bool(CAPITAL_EVENT_PAT.search(t))
+
 def relevance_score(title: str, description: str = '') -> float:
     text = (title + ' ' + description).lower()
     for kw in TIER1:
@@ -974,6 +1004,8 @@ def score_item(item: dict, now_ts: float) -> dict:
         'description': item.get('description', ''),
         'ai_score': round(relevance * 100, 2),
         'ai_label': gn_label,
+        # 2026-12-29: 资本事件内容打标（前端「资本事件」分类按此取，不再只靠专用源）
+        'capital_event': is_capital_event(title, relevance),
         'relevance': round(relevance, 3),
         'authority': authority,
         'depth': depth,
@@ -1418,8 +1450,11 @@ def run(output_dir: str, window_hours: int, opml_path: str, archive_days: int, w
     CAPITAL_WINDOW_HOURS = 7 * 24
     capital_start_ts = now_ts - CAPITAL_WINDOW_HOURS * 3600
     def _is_capital_item(_it):
-        _t = (_it.get('title') or '').lower()
-        return any(k in _t for k in CAPITAL_TIER)
+        # 2026-12-29: 与内容打标同一套正则（去掉融资余额/暂无收购计划这类伪事件）
+        _t = _it.get('title') or ''
+        if CAPITAL_EVENT_NOISE_PAT.search(_t):
+            return False
+        return bool(CAPITAL_EVENT_PAT.search(_t))
 
     time_filtered = []
     missing_ts_count = 0
