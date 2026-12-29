@@ -14,8 +14,7 @@
     <outline text="国内脑机接口资讯" xmlUrl="https://news.google.com/rss/search?q=%E8%84%91%E6%9C%BA%E6%8E%A5%E5%8F%A3+OR+%E7%A5%9E%E7%BB%8F%E6%8E%A5%E5%8F%A3+OR+%E8%84%91%E7%94%B5%E6%8E%A5%E5%8F%A3+OR+BCI&amp;hl=zh-CN&amp;gl=CN&amp;ceid=CN:zh-Hans&amp;when=1d"/>
     <outline text="国内机器人资讯" xmlUrl="https://news.google.com/rss/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA&amp;hl=zh-CN&amp;gl=CN&amp;ceid=CN:zh-Hans&amp;when=1d"/>
     <outline text="国内物理AI资讯" xmlUrl="https://news.google.com/rss/search?q=%E7%89%A9%E7%90%86AI&amp;hl=zh-CN&amp;gl=CN&amp;ceid=CN:zh-Hans&amp;when=1d"/>
-    <!-- 2026-12-29: 原 6 个专用资本源（GN: 资本事件/Capital Events/Noetix 松延/宇树资本/智元资本/傅利叶资本）已移除。
-         OR 宽搜 + when=7d 被 Google 按相关度排序，每天只带 1~2 条进 24h 窗，还漏当天重磅。
-         改为 update_news.py is_capital_event() 在主 feed 里按标题打 capital_event 标记，前端「资本事件」分类按标记取。 -->
+    <!-- 2026-12-29: 资本事件层整体移除（原 6 个专用 GN 资本源 + 前端「资本事件」分类 chip
+         + 内容打标 + 7d 逃逸窗）。融资/IPO 稿仍随主 feed 归机器人/具身智能等正常分类。 -->
   </body>
 </opml>

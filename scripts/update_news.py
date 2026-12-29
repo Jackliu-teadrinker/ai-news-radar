@@ -544,16 +544,8 @@ GN_LABEL_MAP = {
     '国外机器人资讯':               'robotics',
     'GN: 机器人':                'robotics',
     '国内机器人资讯':            'robotics',
-    # Jack 2026-10-23: 资本事件层——融资/IPO/递表/招股 重磅消息归入 capital_events
-    # （新 ai_label，前端注册到 GN_CATEGORIES/GN_PRIORITY/AI_LABEL_TO_GN，不再沉底）
-    'GN: 资本事件':              'capital_events',
-    'GN: Capital Events':        'capital_events',
-    'GN: 融资':                  'capital_events',
-    # 目标公司资本锚点（Noetix/松延 递表港交所、宇树 IPO）
-    'GN: Noetix 松延':           'capital_events',
-    'GN: 宇树资本':              'capital_events',
-    'GN: 智元资本':              'capital_events',
-    'GN: 傅利叶资本':            'capital_events',
+    # 2026-12-29: 资本事件层整体移除（专用源 + 分类 chip + 打标 + 7d 逃逸窗）；
+    # 仅保留 CAPITAL_TIER 作为相关度打分词表，否则纯中文「XX机器人融资」稿会掉到 0.35 被滤掉。
 }
 
 # Custom anchors: map source name → gn_label (high authority sites get top-level labels)
@@ -626,36 +618,6 @@ CAPITAL_TIER = [
     'funding','raises','raised','prospectus','valuation','seed round',
     'series a','series b','series c',
 ]
-
-# 2026-12-29: 资本事件内容打标（替代专用 GN 资本源）
-# 背景：专用源（GN: 资本事件 / 智元资本 等 6 个）用 OR 宽搜 + when=7d，被 Google 按相关度
-# 排序后每天只带 1~2 条进 24h 窗，且漏掉当天重磅（蚂蚁灵波 60 亿、橡鹿数亿都没命中）。
-# 改法：从主 feed 里按「标题命中资本词 + 机器人相关度够高」打标 capital_event=true，
-# 前端「资本事件」分类直接按这个标记取，时效跟主 feed 的 19:00 锚点窗一致。
-CAPITAL_EVENT_PAT = re.compile(
-    r'融资|募资|递表|招股|IPO|Pre-?IPO|上市申请|港交所|科创板|创业板|北交所|'
-    r'战略投资|领投|跟投|天使轮|种子轮|[A-F]\+?轮|轮融资|'
-    r'并购|收购|挂牌|公开发行|募资额|发行价|'
-    r'funding|raises|raised|series [a-e]|seed round|acquir|merger|IPO',
-    re.I,
-)
-# 伪资本事件：券商融资余额/融资融券行情、上市公司"暂无收购计划"、纯股价快讯
-CAPITAL_EVENT_NOISE_PAT = re.compile(
-    r'融资余额|融资融券|融资买入|融资净买入|融资盘|融资客|'
-    r'暂无.{0,20}计划|没有.{0,20}计划|不涉及.{0,10}(收购|并购)|'
-    r'涨停|跌停|收评|收涨|收跌|异动|拉升',
-)
-
-def is_capital_event(title: str, relevance: float) -> bool:
-    """标题命中融资/IPO/递表/招股类事件词，且机器人相关度够高（非噪声行情）。"""
-    t = title or ''
-    # 0.48：T1 0.80 / T2 0.65 / 资本词 0.72 都过；T3 physical AI 0.50 也过（MirroS 这类
-    # 只命中 Physical AI 的融资稿），0.35 兜底档（与机器人无关）挡掉。
-    if relevance < 0.48:
-        return False
-    if CAPITAL_EVENT_NOISE_PAT.search(t):
-        return False
-    return bool(CAPITAL_EVENT_PAT.search(t))
 
 def relevance_score(title: str, description: str = '') -> float:
     text = (title + ' ' + description).lower()
@@ -1004,8 +966,6 @@ def score_item(item: dict, now_ts: float) -> dict:
         'description': item.get('description', ''),
         'ai_score': round(relevance * 100, 2),
         'ai_label': gn_label,
-        # 2026-12-29: 资本事件内容打标（前端「资本事件」分类按此取，不再只靠专用源）
-        'capital_event': is_capital_event(title, relevance),
         'relevance': round(relevance, 3),
         'authority': authority,
         'depth': depth,
@@ -1445,21 +1405,9 @@ def run(output_dir: str, window_hours: int, opml_path: str, archive_days: int, w
     end_utc = datetime.fromtimestamp(now_ts, timezone.utc)
     print(f"[INFO] Time window: {start_utc.strftime('%Y-%m-%d %H:%M')} UTC to {end_utc.strftime('%Y-%m-%d %H:%M')} UTC (window_hours={window_hours})")
 
-    # Jack 2026-10-23: 资本事件 7d 逃逸窗——融资/IPO/递表/招股 重磅消息若比
-    # 锚点窗更早（3~7 天前），仍保留，避免 Noetix 递表这类事件 48h 后从雷达消失。
-    CAPITAL_WINDOW_HOURS = 7 * 24
-    capital_start_ts = now_ts - CAPITAL_WINDOW_HOURS * 3600
-    def _is_capital_item(_it):
-        # 2026-12-29: 与内容打标同一套正则（去掉融资余额/暂无收购计划这类伪事件）
-        _t = _it.get('title') or ''
-        if CAPITAL_EVENT_NOISE_PAT.search(_t):
-            return False
-        return bool(CAPITAL_EVENT_PAT.search(_t))
-
     time_filtered = []
     missing_ts_count = 0
     bad_ts_count = 0
-    capital_escape = 0
     for item in clean_items:
         if not item.get('published_at'):
             # FIX (2026-07-13): log missing timestamp but still include (no silent hard pass)
@@ -1473,18 +1421,12 @@ def run(output_dir: str, window_hours: int, opml_path: str, archive_days: int, w
             dt = datetime.fromisoformat(item['published_at'].replace('Z', '+00:00'))
             if start_ts <= dt.timestamp() <= now_ts:
                 time_filtered.append(item)
-            elif _is_capital_item(item) and capital_start_ts <= dt.timestamp() <= now_ts:
-                # 资本事件 7d 逃逸窗（Jack 2026-10-23）
-                time_filtered.append(item)
-                capital_escape += 1
         except Exception:
             bad_ts_count += 1
             if bad_ts_count <= 3:
                 t = item['title'][:35].encode('ascii', 'replace').decode('ascii')
                 print(f"  [WARN] unparseable published_at: {item['published_at'][:30]} | {t}")
             time_filtered.append(item)
-    if capital_escape:
-        print(f"  [CAPITAL] {capital_escape} capital-event items rescued via 7d escape window")
     if missing_ts_count > 3:
         print(f"  [WARN] ... and {missing_ts_count - 3} more missing published_at")
     if bad_ts_count > 3:
@@ -1595,12 +1537,6 @@ def run(output_dir: str, window_hours: int, opml_path: str, archive_days: int, w
             return True
 
     snapshot = [it for it in updated if _in_window(it)]
-    # 2026-12-29: 归档里老条目没有 capital_event 字段——快照前补一次（只按标题正则，
-    # 不过相关度门：能进归档的本来就是机器人相关条目）。否则打标上线后 24h 内
-    # 「资本事件」分类只含本轮新条目，看上去还是 1~2 条。
-    for _it in updated:
-        if 'capital_event' not in _it:
-            _it['capital_event'] = is_capital_event(_it.get('title', ''), 1.0)
     snapshot.sort(key=lambda x: x.get('total_score', 0), reverse=True)
     print(f"[INFO] 24h snapshot: {len(snapshot)} items (window={window_hours}h, archive={len(archive_items)}, new={len(scored)})")
 

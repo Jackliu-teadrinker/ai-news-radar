@@ -104,7 +104,6 @@ def main():
             by_url[u] = it
             order.append(u)
         added = 0
-        refreshed = 0
         for it in buckets[day]:
             u = it["url"]
             old = by_url.get(u)
@@ -114,18 +113,13 @@ def main():
                 by_url[u] = it
             elif float(it.get("total_score") or 0) > float(old.get("total_score") or 0):
                 by_url[u] = it          # 原地替换，位置不变
-            elif "capital_event" not in old and "capital_event" in it:
-                # 2026-12-29: 新增字段回填——老分片条目缺 capital_event 时从新快照补上，
-                # 否则前端「资本事件」分类只看到本轮新增的几条。
-                old["capital_event"] = it["capital_event"]
-                refreshed += 1
         merged = [by_url[u] for u in order]
 
-        if added == 0 and refreshed == 0 and existing and len(merged) == len(existing):
+        if added == 0 and existing and len(merged) == len(existing):
             print(f"[SHARD] {day}.json 无新增，跳过写入（{len(merged)} 条）")
             continue
         write_day(path, day, generated_at, merged)
-        print(f"[SHARD] {day}.json 新增 {added} 条（回填 {refreshed}），累计 {len(merged)} 条")
+        print(f"[SHARD] {day}.json 新增 {added} 条，累计 {len(merged)} 条")
 
     # index.json
     days = sorted(
