@@ -59,6 +59,8 @@ jobs:
     # repo Settings → Secrets and variables → Actions 加 GN_PROXY_BASE_URL。
     env:
       GN_PROXY_BASE_URL: ${{ secrets.GN_PROXY_BASE_URL }}
+      # 2026-12-29: 公众号采集走 Exa MCP，免费匿名额度已被限流 → 需配 EXA_API_KEY secret
+      EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
 
     steps:
       - name: Checkout

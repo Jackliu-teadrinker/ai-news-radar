@@ -270,6 +270,10 @@ def search_wechat_via_exa(keyword: str, max_results: int = 20) -> list[dict]:
             '    "params": {"name": "web_search_exa",\n'
             '        "arguments": {"query": "site:mp.weixin.qq.com __KW__", "numResults": __NR__, "startPublishedDate": now_minus_24h_str}}}\n'
             'headers = {"Content-Type": "application/json", "Accept": "application/json, text/event-stream"}\n'
+            'import os\n'
+            '_exa_key = os.environ.get("EXA_API_KEY", "").strip()\n'
+            'if _exa_key:\n'
+            '    headers["x-api-key"] = _exa_key\n'
             'r = requests.post(EXA_MCP_URL, json=payload, headers=headers, timeout=45)\n'
             'r.raise_for_status()\n'
             'text = r.content.decode("utf-8", errors="replace").strip()\n'
@@ -302,6 +306,9 @@ def search_wechat_via_exa(keyword: str, max_results: int = 20) -> list[dict]:
             if line.startswith("EXA_B64:"):
                 import base64 as _b64
                 blob = _b64.b64decode(line[8:]).decode("utf-8", errors="replace")
+                if "rate limit" in blob.lower() or "rateLimited" in blob:
+                    print(f"[WECHAT] Exa 被限流（匿名额度用完）→ 需配 EXA_API_KEY secret，keyword={keyword}")
+                    continue
                 results.extend(_parse_exa_text(blob))
     except Exception as e:
         print(f"[WECHAT] Exa MCP 搜索失败 {keyword}: {e}")
