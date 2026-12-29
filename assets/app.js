@@ -1868,8 +1868,10 @@ function setupSectionCollapse(sectionId) {
   });
 }
 setupSectionCollapse('arxivSection');
+setupSectionCollapse('govSection');
 setupSectionCollapse('toutiaoSection');
 setupSectionCollapse('anchorSection');
+setupSectionCollapse('wechatSection');
 
 // 在 init 完成后异步加载今日头条专区
 initToutiaoSection();

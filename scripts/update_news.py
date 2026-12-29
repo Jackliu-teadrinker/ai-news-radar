@@ -1595,6 +1595,12 @@ def run(output_dir: str, window_hours: int, opml_path: str, archive_days: int, w
             return True
 
     snapshot = [it for it in updated if _in_window(it)]
+    # 2026-12-29: 归档里老条目没有 capital_event 字段——快照前补一次（只按标题正则，
+    # 不过相关度门：能进归档的本来就是机器人相关条目）。否则打标上线后 24h 内
+    # 「资本事件」分类只含本轮新条目，看上去还是 1~2 条。
+    for _it in updated:
+        if 'capital_event' not in _it:
+            _it['capital_event'] = is_capital_event(_it.get('title', ''), 1.0)
     snapshot.sort(key=lambda x: x.get('total_score', 0), reverse=True)
     print(f"[INFO] 24h snapshot: {len(snapshot)} items (window={window_hours}h, archive={len(archive_items)}, new={len(scored)})")
 
