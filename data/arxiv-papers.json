@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:29:30.764502+00:00",
+  "generated_at": "2026-12-29T06:35:41.843300+00:00",
   "total_items": 51,
   "items": [
     {
@@ -192,7 +192,7 @@
       ],
       "published_at": "2026-12-27T13:15:58+00:00",
       "updated_at": "2026-12-27T13:15:58Z",
-      "title_zh": "FARVLA：力对齐的 Real2Sim2Real 管道，具有用于力感知 VLA 模型的剩余强化学习",
+      "title_zh": "FARVLA：用于力感知 VLA 模型的力对齐 Real2Sim2Real 管道，具有剩余强化学习",
       "embodied_score": 13.0,
       "relevance": 0.38,
       "description": "Force-aware vision-language-action (VLA) models learn contact-rich manipulation from demonstrations, but collecting additional real-world interactions for reinforcement learning (RL) is costly. Training in simulation offers a way to refine these policies, yet discrepancies between simulated and real force feedback hinder transfer. We present FARVLA, a Real2Sim2Real framework that trains a gated residual policy entirely in simulation. We replay real demonstrations in simulation and train domain-specific encoders to predict future real forces and align trends across paired trajectories. A force-conditioned VLA is then adapted using demonstrations from both domains and frozen during residual training. A teacher with access to privileged simulator observations guides the residual policy, which predicts both a pose correction and a continuous weight that controls how strongly to intervene. Across four primary tasks, FARVLA achieves mean success rates of 86.0% in simulation and 72.0% on a real robot, exceeding the strongest baseline, TA-VLA, by 22.5 and 6.0 percentage points, respectively. When we include three additional tasks, FARVLA succeeds in 295 of 350 simulated trials (84.3%) and 247 of 350 real-robot trials (70.6%).",
@@ -325,7 +325,7 @@
       ],
       "published_at": "2026-12-27T12:39:19+00:00",
       "updated_at": "2026-12-27T12:39:19Z",
-      "title_zh": "基于库普曼的残差强化学习轮式移动机器人轨迹跟踪模型预测控制",
+      "title_zh": "基于库普曼的剩余强化学习轮式移动机器人轨迹跟踪模型预测控制",
       "embodied_score": 12.0,
       "relevance": 0.38,
       "description": "This paper introduces a data-efficient hybrid framework integrating analytic Koopman modeling, model predictive control (MPC), and residual reinforcement learning (RL) for robust trajectory tracking of wheeled mobile robots (WMRs) on spatially varying slippery surfaces. An analytic bilinear Koopman prior is derived from first-principles kinematics to capture translation-rotation coupling, then refined with a data-driven residual via extended dynamic mode decomposition (EDMD) using trajectories from randomized slip fields. This combined predictor maintains physical interpretability while compensating for modeling errors, facilitating accurate multi-step forecasts in uncertain conditions. The predictor is incorporated into a receding-horizon MPC for constraint-aware baseline control, augmented online by a bounded residual RL policy that targets persistent mismatches. This design enhances sample efficiency and safety relative to pure end-to-end learning, as the MPC provides a dependable nominal trajectory. Simulations across diverse slip conditions demonstrate superior long-horizon prediction accuracy over naive EDMD and improved closed-loop tracking with smoother inputs in challenging scenarios. The method is interpretable, straightforward to deploy, and hardware-transferable, offering practical value for autonomous navigation on low-friction terrains.",
