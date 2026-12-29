@@ -1902,3 +1902,112 @@ if (typeof pollWechatSection === 'function') {
   // 首次立即加载
   pollWechatSection();
 }
+
+// ═══════════════════════════════════════════════
+// 专区快捷导航（2026-12-29）
+// 点导航直达学术/政府/头条/锚点/微信专区；
+// 折叠的专区自动展开，空专区提示不跳转。
+// ═══════════════════════════════════════════════
+(function initSectionNav() {
+  const nav = document.getElementById('sectionNav');
+  if (!nav) return;
+  const links = Array.from(nav.querySelectorAll('.section-nav-link'));
+  let toastEl = null;
+  let toastTimer = null;
+
+  function showToast(msg) {
+    if (!toastEl) {
+      toastEl = document.createElement('div');
+      toastEl.className = 'section-nav-toast';
+      document.body.appendChild(toastEl);
+    }
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove('show'), 1800);
+  }
+
+  function isSectionAvailable(section) {
+    if (!section) return false;
+    if (section.style.display === 'none') return false;
+    const list = section.querySelector('.news-list');
+    if (!list) return true;
+    return Array.from(list.children).some(el => !el.classList.contains('empty'));
+  }
+
+  function setActive(sectionId) {
+    links.forEach(l => l.classList.toggle('active', l.dataset.target === sectionId));
+  }
+
+  function jumpTo(sectionId, smooth) {
+    const section = document.getElementById(sectionId);
+    if (!section) return;
+    if (!isSectionAvailable(section)) {
+      const link = links.find(l => l.dataset.target === sectionId);
+      showToast((link ? link.textContent.trim() : '该专区') + ' 暂无内容');
+      return;
+    }
+    section.classList.remove('collapsed');
+    section.scrollIntoView({ behavior: smooth === false ? 'auto' : 'smooth', block: 'start' });
+    if (history.replaceState) history.replaceState(null, '', '#' + sectionId);
+    setActive(sectionId);
+  }
+
+  links.forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      jumpTo(link.dataset.target, true);
+    });
+  });
+
+  // 滚动时高亮当前所在专区（时间戳节流，不依赖 rAF——后台标签页 rAF 不触发）
+  let lastScrollCheck = 0;
+  function updateActiveOnScroll() {
+    const navBottom = nav.getBoundingClientRect().bottom;
+    let current = '';
+    links.forEach(link => {
+      const sec = document.getElementById(link.dataset.target);
+      if (!sec || sec.style.display === 'none') return;
+      if (sec.getBoundingClientRect().top <= navBottom + 24) current = link.dataset.target;
+    });
+    setActive(current);
+  }
+  window.addEventListener('scroll', () => {
+    const now = Date.now();
+    if (now - lastScrollCheck < 100) return;
+    lastScrollCheck = now;
+    updateActiveOnScroll();
+  }, { passive: true });
+  updateActiveOnScroll();
+
+  // 空专区在导航上淡化提示
+  function refreshEmptyState() {
+    links.forEach(link => {
+      const sec = document.getElementById(link.dataset.target);
+      const empty = !isSectionAvailable(sec);
+      link.classList.toggle('is-empty', empty);
+      if (empty) link.title = '该专区当前暂无内容';
+      else link.removeAttribute('title');
+    });
+  }
+  setTimeout(refreshEmptyState, 1500);
+  setInterval(refreshEmptyState, 5000);
+
+  // 支持带 hash 直达（如 /#govSection），等异步专区加载完再跳
+  if (location.hash) {
+    const id = location.hash.slice(1);
+    if (links.some(l => l.dataset.target === id)) {
+      let tries = 0;
+      const timer = setInterval(() => {
+        tries++;
+        const sec = document.getElementById(id);
+        if (sec && isSectionAvailable(sec)) {
+          clearInterval(timer);
+          jumpTo(id, false);
+        } else if (tries >= 20) {
+          clearInterval(timer);
+        }
+      }, 400);
+    }
+  }
+})();

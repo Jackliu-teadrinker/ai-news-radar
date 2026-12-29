@@ -134,6 +134,75 @@ button {
   background: rgba(14, 110, 120, .16);
 }
 
+/* ── 专区快捷导航（吸顶）────────────── */
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, .92);
+  -webkit-backdrop-filter: saturate(1.4) blur(8px);
+  backdrop-filter: saturate(1.4) blur(8px);
+  box-shadow: var(--shadow-sm);
+}
+.section-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.section-nav-link:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.section-nav-link.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.section-nav-link.is-empty {
+  opacity: .45;
+}
+.section-nav-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%) translateY(8px);
+  z-index: 80;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: rgba(28, 30, 33, .92);
+  color: #fff;
+  font-size: 13px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .18s, transform .18s;
+}
+.section-nav-toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+/* 跳转落点避开吸顶导航 */
+#arxivSection, #govSection, #toutiaoSection, #anchorSection, #wechatSection {
+  scroll-margin-top: 72px;
+}
+
 /* ── 分类计数胶囊栏 ───────────────── */
 .category-bar {
   margin-bottom: 14px;
@@ -994,6 +1063,24 @@ section.collapsed .list-head {
 @media (max-width: 760px) {
   .shell {
     padding: 18px 12px 36px;
+  }
+  /* 专区导航：窄屏单行横滑 */
+  .section-nav {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding: 8px 10px;
+  }
+  .section-nav::-webkit-scrollbar {
+    display: none;
+  }
+  .section-nav-link {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+  #arxivSection, #govSection, #toutiaoSection, #anchorSection, #wechatSection {
+    scroll-margin-top: 64px;
   }
   .hero {
     grid-template-columns: 1fr;

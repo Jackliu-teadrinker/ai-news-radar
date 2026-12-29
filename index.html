@@ -24,7 +24,7 @@
       content="自动整理过去 24 小时值得看的机器人、具身智能、脑机接口更新；由 Jack 团队精选精准来源。"
     />
     <link rel="icon" href="./assets/logo.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="./assets/styles.css?v=20261207081547" />
+    <link rel="stylesheet" href="./assets/styles.css?v=20261229130554" />
   </head>
   <body>
     <main class="shell">
@@ -44,6 +44,15 @@
           <a class="gh-pill" href="https://github.com/Jackliu-teadrinker/ai-news-radar-v2" target="_blank" rel="noopener noreferrer">GitHub 与接入指南</a>
         </div>
       </header>
+
+      <!-- 专区快捷导航（2026-12-29）：点击直达各专区，折叠的专区自动展开 -->
+      <nav class="section-nav" id="sectionNav" aria-label="专区快捷导航">
+        <a class="section-nav-link" href="#arxivSection" data-target="arxivSection">🎓 学术专区</a>
+        <a class="section-nav-link" href="#govSection" data-target="govSection">🏛️ 政府专区</a>
+        <a class="section-nav-link" href="#toutiaoSection" data-target="toutiaoSection">📰 今日头条</a>
+        <a class="section-nav-link" href="#anchorSection" data-target="anchorSection">🔗 精选锚点</a>
+        <a class="section-nav-link" href="#wechatSection" data-target="wechatSection">📱 微信公众号</a>
+      </nav>
 
       <section class="primary-controls" aria-label="筛选与排序">
         <section class="category-bar" id="categoryBar"></section>
@@ -163,6 +172,6 @@
       </article>
     </template>
 
-    <script src="./assets/app.js?v=20261229050708" defer></script>
+    <script src="./assets/app.js?v=20261229130554" defer></script>
   </body>
 </html>
