@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T14:38:56.289493+00:00",
+  "generated_at": "2027-01-02T15:19:38.058602+00:00",
   "window_start": "2027-01-02T19:00:00+08:00",
-  "window_end": "2027-01-02T22:38:55.610830+08:00",
+  "window_end": "2027-01-02T23:18:57.142303+08:00",
   "total_items": 5,
   "items": [
     {
@@ -21,9 +21,9 @@
       "relevance": 0.26,
       "authority": 5,
       "depth": 8,
-      "timeliness": 21.9,
+      "timeliness": 21.2,
       "writing_value": 5,
-      "total_score": 65.9,
+      "total_score": 65.2,
       "_hx": {
         "topic": 0,
         "conflict": 0,
@@ -31,7 +31,7 @@
         "pr_pen": 0,
         "rel": 26.0,
         "auth": 5,
-        "tim": 21.872560032010078,
+        "tim": 21.205573443174362,
         "writing": 5,
         "depth": 8,
         "secjunk": 0,
@@ -49,7 +49,7 @@
     {
       "id": "57de4bd8649a4f8dc6d40a019ba7fccd0dfb5b0a",
       "title": "Robotic telesurgery brings surgical expertise across continents",
-      "title_zh": "机器人远程手术带来了跨越各大洲的外科专业知识",
+      "title_zh": "",
       "url": "https://www.nature.com/articles/d41586-026-03946-8",
       "published_at": null,
       "category": "Nature",
@@ -91,7 +91,7 @@
     {
       "id": "63801a6249a42d7f37a5a6553e633d0ebda2401e",
       "title": "On-chip training and planning with cognitive maps on a memristive chip",
-      "title_zh": "利用忆阻芯片上的认知图进行片上训练和规划",
+      "title_zh": "",
       "url": "https://www.nature.com/articles/s41586-026-11456-w",
       "published_at": null,
       "category": "Nature",
@@ -133,7 +133,7 @@
     {
       "id": "490d68b8e171735c624feff32f6f4f198cb2f197",
       "title": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
-      "title_zh": "活性甲基-CoM还原酶的结构，地球上主要的甲烷生产者",
+      "title_zh": "",
       "url": "https://www.nature.com/articles/s41586-026-11442-2",
       "published_at": null,
       "category": "Nature",
@@ -175,7 +175,7 @@
     {
       "id": "db82eff68b5d1056743781f120ac34ff5353f438",
       "title": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
-      "title_zh": "Bottromycin 通过将 EF-Tu-Gly-tRNA 捕获在核糖体上来抑制翻译",
+      "title_zh": "",
       "url": "https://www.nature.com/articles/s41586-026-11429-z",
       "published_at": null,
       "category": "Nature",
